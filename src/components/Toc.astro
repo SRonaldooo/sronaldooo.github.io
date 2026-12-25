@@ -1,0 +1,115 @@
+---
+// Chapter list for long posts: `##` headings, with their `###` sections folded underneath.
+// Must stay outside `data-pagefind-body`, or its text shows up in search results.
+const { headings } = Astro.props;
+
+const chapters = [];
+for (const h of headings) {
+  if (h.depth === 2) chapters.push({ ...h, sections: [] });
+  else if (h.depth === 3) chapters.at(-1)?.sections.push(h);
+}
+
+// "Part 1: …" is a `##` like the numbered chapters below it, so tell them apart by their text.
+const kind = ({ text }) => (/^Part \d/.test(text) ? 'part' : /^\d+\. /.test(text) ? 'chapter' : undefined);
+---
+<nav aria-label="Contents">
+  <details class="toc">
+    <summary>Contents</summary>
+    <ol class="toc-list">
+      {chapters.map((c) => (
+        <li class={kind(c)}>
+          <a href={`#${c.slug}`}>{c.text}</a>
+          {c.sections.length > 0 && (
+            <details class="toc-sections">
+              <summary aria-label={`${c.sections.length} sections in ${c.text}`}>
+                {c.sections.length} {c.sections.length === 1 ? 'section' : 'sections'}
+              </summary>
+              <ol>
+                {c.sections.map((s) => <li><a href={`#${s.slug}`}>{s.text}</a></li>)}
+              </ol>
+            </details>
+          )}
+        </li>
+      ))}
+    </ol>
+  </details>
+</nav>
+
+<!-- Inline, so it is only sent with pages that have the sidebar. -->
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', () => {
+    const toc = document.querySelector('.toc');
+    const list = toc.querySelector('.toc-list');
+    const wide = matchMedia('(min-width: 62rem)'); // same width as in styles.css
+    const entries = [...list.querySelectorAll('a')].map((link) => ({
+      link,
+      heading: document.getElementById(decodeURIComponent(link.hash.slice(1))),
+    }));
+    const opened = new Set(); // section lists opened by this script, not by the reader
+    let current, chapter;
+
+    // Scrolls the list only, never the page.
+    const reveal = () => {
+      if (!current) return;
+      const item = current.getBoundingClientRect();
+      const box = list.getBoundingClientRect();
+      if (item.top < box.top || item.bottom > box.bottom) list.scrollTop += item.top - box.top - box.height / 3;
+    };
+
+    const update = () => {
+      // A heading counts as reached once it is just below where a jump to it would land.
+      const line = (parseFloat(getComputedStyle(entries[0].heading).scrollMarginTop) || 0) + 8;
+      let link;
+      for (const entry of entries) {
+        if (entry.heading.getBoundingClientRect().top > line) break;
+        link = entry.link;
+      }
+      if (link === current) return;
+      current?.removeAttribute('aria-current');
+      current = link;
+      current?.setAttribute('aria-current', 'location');
+
+      // Section lists only change on reaching another chapter, so one closed by hand stays closed.
+      const item = current?.closest('.toc-list > li');
+      if (item !== chapter) {
+        chapter = item;
+        const sections = item?.querySelector('.toc-sections');
+        for (const other of opened) {
+          if (other === sections || other.contains(document.activeElement)) continue;
+          other.open = false;
+          opened.delete(other);
+        }
+        if (sections && !sections.open) {
+          sections.open = true;
+          opened.add(sections);
+        }
+      }
+      if (wide.matches && !list.matches(':hover, :focus-within')) reveal();
+    };
+
+    let queued = false;
+    const queue = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; update(); });
+    };
+
+    // Once the reader works a section list by hand, leave it to them.
+    list.addEventListener('click', (event) => {
+      const summary = event.target.closest('summary');
+      if (summary) opened.delete(summary.parentElement);
+      else if (event.target.closest('a') && !wide.matches) toc.open = false;
+    });
+    toc.addEventListener('toggle', () => { if (toc.open) reveal(); });
+    toc.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || wide.matches || !toc.open) return;
+      toc.open = false;
+      toc.querySelector('summary').focus();
+    });
+    const layout = () => { toc.open = wide.matches; queue(); };
+    wide.addEventListener('change', layout);
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    layout();
+  });
+</script>

@@ -10,28 +10,6 @@ This is a long economic history of the land that is now Malaysia, from the Melak
 
 *It was drafted with one AI research tool, then fact-checked and completed with another. Links next to a claim show what it was checked against. A dagger (†) marks a figure that could not be checked. Passages with neither are general narrative that was not checked line by line. Data run to 25 December 2026.*
 
-## Contents
-
-- [The bottom line](#the-bottom-line)
-- [How to read this history](#how-to-read-this-history)
-- [Prologue: Before Melaka](#prologue-before-melaka)
-- [Part 1: From maritime trading kingdoms to colonial export economies, c. 1400–1941](#part-1-from-maritime-trading-kingdoms-to-colonial-export-economies-c-14001941)
-  - [1. Melaka and the trading world, c. 1400–1511](#1-melaka-and-the-trading-world-c-14001511)
-  - [2. Portuguese and Dutch expansion, and the regional sultanates, 1511–1786](#2-portuguese-and-dutch-expansion-and-the-regional-sultanates-15111786)
-  - [3. British expansion and the colonial export economy, 1786–1941](#3-british-expansion-and-the-colonial-export-economy-17861941)
-- [Part 2: War, independence, redistribution and the developmental state, 1941–1985](#part-2-war-independence-redistribution-and-the-developmental-state-19411985)
-  - [4. Japanese occupation and post-war reconstruction, 1941–1957](#4-japanese-occupation-and-post-war-reconstruction-19411957)
-  - [5. Independence, the formation of Malaysia and early diversification, 1957–1969](#5-independence-the-formation-of-malaysia-and-early-diversification-19571969)
-  - [6. The New Economic Policy and state-led development, 1970–1985](#6-the-new-economic-policy-and-state-led-development-19701985)
-- [Part 3: The industrial miracle, the Asian Financial Crisis and the lost momentum, 1986–2008](#part-3-the-industrial-miracle-the-asian-financial-crisis-and-the-lost-momentum-19862008)
-  - [7. Liberalisation, industrialisation and the economic boom, 1986–1997](#7-liberalisation-industrialisation-and-the-economic-boom-19861997)
-  - [8. The Asian Financial Crisis and its aftermath, 1997–2008](#8-the-asian-financial-crisis-and-its-aftermath-19972008)
-- [Part 4: The struggle to become a high-income economy, 2008–2026](#part-4-the-struggle-to-become-a-high-income-economy-20082026)
-  - [9. The Global Financial Crisis, economic reform and the pandemic, 2008–2021](#9-the-global-financial-crisis-economic-reform-and-the-pandemic-20082021)
-  - [10. Recovery, renewed industrial ambition and the contemporary economy, 2022–2026](#10-recovery-renewed-industrial-ambition-and-the-contemporary-economy-20222026)
-- [Part 5: What the whole history explains](#part-5-what-the-whole-history-explains)
-- [Sources](#sources)
-
 ## The bottom line
 
 Malaysia became relatively prosperous because successive governments and commercial elites proved exceptionally capable of connecting local resources, labour and infrastructure to international markets. Its greatest historical successes have involved supplying what the world economy demanded, from spices and tin to rubber, petroleum and semiconductors. Its central weakness has been converting that commercial success into sustained, domestically generated technological advancement.

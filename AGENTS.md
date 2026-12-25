@@ -6,7 +6,7 @@ This repo is public. Never commit secrets, private drafts or personal details. `
 
 ## Stack
 
-- Astro 7, static output. No UI framework, no Tailwind, no client-side JavaScript except on the search page.
+- Astro 7, static output. No UI framework, no Tailwind. Client-side JavaScript only where a feature needs it: the search page and the chapter sidebar.
 - Pagefind for search, `@astrojs/rss`, `@astrojs/sitemap`.
 - Hosted on GitHub Pages. CI uses Node 24.
 
@@ -32,6 +32,7 @@ There are no tests or linters. `npm run build` is the check: it must pass before
 | `src/layouts/Base.astro` | Page shell: head, header, nav, footer |
 | `src/pages/posts/[...id].astro` | Post page template |
 | `src/components/PostList.astro` | Post list used by the home, topic and tag pages |
+| `src/components/Toc.astro` | Chapter sidebar and its script, for posts with 5 or more `##` headings |
 | `src/styles.css` | All styles |
 | `.github/workflows/deploy.yml` | Build and deploy |
 
@@ -64,20 +65,15 @@ draft: false          # optional
 - Colours are CSS variables in `:root`, with a dark version through `prefers-color-scheme`. Use the variables and check both modes.
 - Wide tables scroll sideways inside themselves. The page itself must never scroll sideways on a phone.
 
-## Planned features
+## Chapter sidebar
 
-Ideas from the owner. Nothing here is built yet, so agree on the design first.
+Posts with 5 or more `##` headings get a list of chapters: a sticky sidebar from 62rem wide, a sticky "Contents" bar below that. Don't write a "Contents" list in a post by hand.
 
-**Chapter sidebar for long posts.** Notes for whoever builds it:
-
-- `render(post)` in `[...id].astro` also returns `headings` (`depth`, `slug`, `text`), so no extra package is needed.
-- `body` is capped at 44rem, so a sidebar needs a layout change on wide screens. On phones it should collapse, for example into a `<details>` block.
-- The test case is `malaysia-economic-history.md`: about 43,000 words, 20 `##` headings and over 100 `###` headings. Showing every heading at once is too much. Consider listing `##` and opening the `###` headings of the current chapter only.
-- In that post, "Part 1" and chapter "1." are both `##`, so heading depth alone does not show which chapters belong to which part.
-- It also has a handwritten "Contents" list, which would duplicate a sidebar.
-- Short posts should not get a sidebar.
-- Keep the sidebar outside `data-pagefind-body`, or its text will show up in search results.
-- Useful extras: highlight the current section, keyboard access, and `scroll-margin-top` if anything becomes sticky.
+- It lists `##` headings, with `###` sections folded underneath. `####` and deeper are left out.
+- A `##` that starts "Part 1" and so on is styled as a part, and one that starts "1. " is indented under it.
+- The script marks the current section with `aria-current` and opens its chapter. It only closes lists it opened itself.
+- The 62rem breakpoint is in both `Toc.astro` and `styles.css`.
+- Without JavaScript the list still works, but nothing is highlighted.
 
 ## The Malaysia economic history post
 
@@ -90,7 +86,7 @@ Ideas from the owner. Nothing here is built yet, so agree on the design first.
 - Say when a figure is a calculation and not quoted from a source.
 - No Wikipedia as a source.
 - When a source is checked, update "Sources" at the end, including the "Named in the text but not opened" list.
-- Heading text creates the anchor links. If a heading changes, fix the "Contents" list too.
+- Heading text creates the anchor links, so changing a heading breaks links that point to it.
 - Some figures appear more than once. Search the whole file before changing one.
 
 Next to check, in order of value:

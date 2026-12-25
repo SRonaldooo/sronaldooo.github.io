@@ -2,7 +2,7 @@
 import { SITE_TITLE, SITE_DESCRIPTION, TOPICS } from '../site.js';
 import { slug } from '../lib/posts.js';
 import '../styles.css';
-const { title, description = SITE_DESCRIPTION } = Astro.props;
+const { title, description = SITE_DESCRIPTION, toc = false } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
@@ -13,7 +13,7 @@ const { title, description = SITE_DESCRIPTION } = Astro.props;
     <meta name="description" content={description} />
     <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href="/rss.xml" />
   </head>
-  <body>
+  <body class={toc ? 'has-toc' : undefined}>
     <header>
       <a class="brand" href="/">{SITE_TITLE}</a>
       <nav>

@@ -23,3 +23,29 @@ th, td { border:1px solid var(--line); padding:.4rem .7rem; text-align:left; }
 pre { overflow-x:auto; padding:1rem; border-radius:6px; }
 blockquote { margin-left:0; padding-left:1rem; border-left:3px solid var(--line); color:var(--muted); }
 footer { margin-top:3rem; border-top:1px solid var(--line); padding-top:1rem; color:var(--muted); font-size:.9rem; }
+
+/* Chapter list on long posts: a sticky bar on narrow screens, a sidebar on wide ones. */
+.has-toc article :is(h2, h3, h4) { scroll-margin-top:3.75rem; }
+nav[aria-label="Contents"] { display:contents; }
+.toc { position:sticky; top:0; z-index:1; margin:-1rem 0 1.5rem; background:var(--bg); border-bottom:1px solid var(--line); font-size:.9rem; line-height:1.4; }
+.toc > summary { padding:.7rem 0; cursor:pointer; font-weight:bold; }
+.toc-list { position:absolute; top:100%; left:0; right:0; max-height:70vh; max-height:70dvh; overflow-y:auto; overscroll-behavior:contain;
+  margin:0; padding:.25rem .75rem .75rem; list-style:none; background:var(--bg); border:1px solid var(--line); box-shadow:0 8px 16px rgb(0 0 0 / .2); }
+.toc-list ol { list-style:none; margin:0; padding-left:.75rem; border-left:1px solid var(--line); }
+.toc-list a { display:block; padding:.3rem 0; color:var(--fg); text-decoration:none; }
+.toc-list a:hover { text-decoration:underline; }
+.toc-list a[aria-current] { color:var(--accent); font-weight:bold; }
+.toc-list .part { margin-top:.75rem; font-weight:bold; }
+.toc-list .part ol { font-weight:normal; }
+.toc-list .chapter { padding-left:.75rem; }
+.toc-sections > summary { padding:.15rem 0; cursor:pointer; color:var(--muted); font-size:.8rem; font-weight:normal; }
+@media (min-width: 62rem) {
+  body.has-toc { max-width:62rem; }
+  .has-toc main { display:grid; grid-template-columns:16rem minmax(0,1fr); gap:2.5rem; }
+  .has-toc article { min-width:0; }
+  .has-toc article :is(h2, h3, h4) { scroll-margin-top:1rem; }
+  .toc { align-self:start; margin:0; border:0; }
+  .toc > summary { display:none; }
+  .toc::details-content { content-visibility:visible; display:block; } /* open even without JavaScript */
+  .toc-list { position:static; max-height:100vh; max-height:100dvh; padding:1rem .5rem 1rem 0; border:0; box-shadow:none; }
+}
