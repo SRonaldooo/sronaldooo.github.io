@@ -57,7 +57,7 @@ I use three evidence classifications throughout.
 - **Contested — credible historians or economists disagree about the interpretation, magnitude or causation.**
 - **Uncertain — surviving evidence is insufficient to reach a firm conclusion.**
 
-A dagger (†) marks a figure or specific claim that I carried over from my research draft and could not check against a source I could open. Most come from books, journal articles and older five-year plans. Treat them as unverified, and don't cite them without checking the original source.
+A dagger (†) marks a figure or specific claim that I carried over from my research draft and could not check against a source I could open. Most come from books and journal articles. Treat them as unverified, and don't cite them without checking the original source.
 
 The periods follow the usual turning points, with internal subdivisions where these differ across territories. The year 1786, for example, is important for Penang but has much less significance for Sabah. The establishment of Brooke rule in 1841 and the British North Borneo Company's charter in 1881 are more consequential turning points for Sarawak and Sabah respectively.
 
@@ -555,7 +555,7 @@ Historical export records illustrate the scale of the transformation.
 | Other exports | Straits $5.58 million | 12.2% |
 | Total | Straits $45.77 million | 100% |
 
-Source: Sarawak Annual Report 1951, reproduced by Amarjit Kaur. Percentages calculated from the published nominal values. Rounding affects totals.
+Source: Sarawak Annual Report 1951, reproduced by Amarjit Kaur. The total matches the original report (p. 33); I did not find the breakdown by commodity there. Percentages calculated from the published nominal values. Rounding affects totals.
 
 These are gross export values, which must not be interpreted as domestic GDP or locally retained income. Rubber and refined petroleum together accounted for approximately 82% of recorded export value. A separate account confirms the petroleum figure and the rough proportions ([Economic History Malaysia](https://www.ehm.my/publications/articles/sarawaks-economy-from-the-late-19th-century-to-the-mid-20th-century)). Sarawak had become deeply integrated into international commodity markets while remaining highly exposed to changes in external prices.
 
@@ -919,7 +919,7 @@ The Chartered Company relinquished its governing authority following the destruc
 
 #### Sarawak
 
-The cession of Sarawak by Charles Vyner Brooke generated substantial political opposition. Some supporters believed direct British administration would provide the financial resources necessary for reconstruction. Opponents regarded cession as a violation of Sarawak's political interests and aspirations for eventual self-government. Post-war development planning expanded from an initial proposal of $13 million to approximately $23.56 million over a longer period extending to 1956.†
+The cession of Sarawak by Charles Vyner Brooke generated substantial political opposition. Some supporters believed direct British administration would provide the financial resources necessary for reconstruction. Opponents regarded cession as a violation of Sarawak's political interests and aspirations for eventual self-government. Development planning grew quickly under the new colony. By 1952 the top-priority schemes in Sarawak's development plan were costed at $56.2 million, although only about $5 million had been spent by the end of 1951 (*Sarawak Annual Report 1952*, p. 5).
 
 Neither sum should be treated as a direct measure of welfare improvement. Much of the expenditure restored previously damaged assets. The deeper consequence was the introduction of more systematic development administration. For both territories, the 1950s became a period of institutional reconstruction and expanded public investment while the Peninsula was already moving towards political independence.
 
@@ -943,7 +943,7 @@ The country benefited from a geopolitical crisis thousands of kilometres away wh
 
 #### The inheritance of 1957
 
-The Federation of Malaya achieved independence on 31 August 1957. It possessed a valuable export economy, established institutions and considerable potential for agricultural development. But foreign ownership remained extensive. Historical estimates suggest that foreign interests held approximately 62% of share capital in limited companies in 1957, including dominant positions in plantations and mining.† Political independence consequently arrived well before economic ownership had been substantially transferred to Malaysians.
+The Federation of Malaya achieved independence on 31 August 1957. It possessed a valuable export economy, established institutions and considerable potential for agricultural development. But foreign ownership remained extensive. I found no reliable ownership survey for 1957. The earliest official one I could check, for 1969, still put foreign interests at 62.1% of share capital in West Malaysian limited companies. Chinese shareholders held 22.8%, Malays 1.5% and Indians 0.9% ([Second Malaysia Plan, p. 40](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975)). Political independence consequently arrived well before economic ownership had been substantially transferred to Malaysians.
 
 ## 5. Independence, the formation of Malaysia and early diversification, 1957–1969
 
@@ -983,7 +983,7 @@ The establishment of Bank Negara was particularly significant. Under the older c
 
 FELDA is arguably one of Malaysia's most consequential development institutions. Established in 1956, it was designed to open agricultural land and provide opportunities for households possessing insufficient land or income. Its significance came from the combination of several interventions. Settlers received access to land, agricultural inputs, financing, housing, infrastructure and organised marketing arrangements. These services addressed problems that individual smallholders frequently could not overcome independently.
 
-A household might possess the labour required to cultivate rubber or oil palm but lack the resources to survive several years before the crop produced income. FELDA helped bridge that gap. By May 1965, Parliament was informed that the authority had planted approximately 147,500 acres of rubber and oil palm and settled 8,038 families comprising 48,228 people.†
+A household might possess the labour required to cultivate rubber or oil palm but lack the resources to survive several years before the crop produced income. FELDA helped bridge that gap. By 1970 the authority had developed 308,400 acres and settled 20,700 families on 90 schemes ([Second Malaysia Plan, p. 11](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975)).
 
 #### Why FELDA was economically important
 
@@ -999,7 +999,7 @@ The benefits were unevenly distributed. The model depended on access to new land
 
 Natural rubber faced an important technological threat following the Second World War. During the Japanese occupation, the United States had accelerated the development of petroleum-based synthetic rubber. Natural rubber remained valuable, but the assumption that future industrial growth would translate directly into equivalent demand for Southeast Asian rubber became increasingly questionable. Oil palm offered an attractive alternative.
 
-It could reach commercial maturity more quickly than rubber and offered competitive returns under suitable conditions. By the early 1960s, Malaya supplied approximately one-fifth of world palm oil demand.† North Borneo also began developing oil palm estates, including a smallholder scheme covering approximately 3,000 hectares in the Beaufort–Klias area.† Malaysia's subsequent success in palm oil cannot be attributed solely to climate.
+It could reach commercial maturity more quickly than rubber and offered competitive returns under suitable conditions. By the 1960s, Malaysia supplied about one-fifth of world palm oil demand ([Drabble](https://eh.net/encyclopedia/economic-history-of-malaysia/)). The area planted grew from 132,000 acres in 1960 to about 665,000 in 1970 ([Second Malaysia Plan, p. 14](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975)). North Borneo also began developing oil palm estates, including a smallholder scheme covering approximately 3,000 hectares in the Beaufort–Klias area.† Malaysia's subsequent success in palm oil cannot be attributed solely to climate.
 
 Research into the international development of the industry identifies the importance of agricultural knowledge transfers, investment, political stability and supportive institutions in the shift of global palm oil production towards Southeast Asia. This was an early demonstration that commodity production could support technological development through better planting materials, processing methods, agricultural research and coordinated institutions.
 
@@ -1017,7 +1017,7 @@ This was extraordinary growth. It would provide the state government with signif
 
 #### Sarawak's mixed resource economy
 
-Sarawak retained a more varied export structure involving rubber, pepper, sago, timber and petroleum-related activity. Its domestic oil production faced difficulties after the war. The Lutong refinery increasingly depended on crude supplies from Brunei's Seria field. Commercial agriculture also created pressure on food production. Estimated rice imports increased from around 20,000 tonnes in 1950 to roughly 60,000 tonnes by the early 1960s, supplying approximately half or more of consumption.†
+Sarawak retained a more varied export structure involving rubber, pepper, sago, timber and petroleum-related activity. Its domestic oil production faced difficulties after the war. The Lutong refinery increasingly depended on crude supplies from Brunei's Seria field. Commercial agriculture also created pressure on food production. Rice imports rose from 11,517 tonnes in 1949 to 31,907 tonnes in 1951. When export prices were high, imports could supply as much as half of what Sarawak needed (*Sarawak Annual Report 1952*, p. 52). They reportedly reached roughly 60,000 tonnes by the early 1960s.†
 
 Sarawak's 1958 Land Code also became an important long-term institutional development. It recognised categories of native customary land while restricting the subsequent creation of customary rights under specified circumstances. Its implications would become increasingly significant when commercial logging and plantation development expanded into the interior.
 
@@ -1049,13 +1049,14 @@ Article VIII of MA63 committed the relevant governments to implementing specifie
 
 | Arrangement | Sabah | Sarawak |
 | --- | --- | --- |
-| Special financial assistance | Revenue-growth grant based on a 40% formula | Escalating annual grant |
+| Special financial assistance | Revenue-growth grant based on a 40% formula | $5.8 million a year, plus a grant rising from $3.5 million in 1964 to $21 million in 1968 |
 | Revenue from timber export duties | Special assignment | Special assignment |
+| Share of other customs revenue | 30%, while the state ran its own health services | None |
 | State authority over land and forests | Substantial retained authority | Substantial retained authority |
 | Special grant review mechanism | Article 112D | Article 112D |
 | Initial five-year development discussions | $200 million identified by North Borneo delegation | $300 million accepted for planning purposes |
 
-Sources: IGC Report, particularly paragraph 24, and the constitutional arrangements introduced in 1963.†
+Sources: [Inter-Governmental Committee Report, para. 24](https://sagc.sabah.gov.my/sites/default/files/law/IGCReport.pdf), and the [Malaysia Agreement 1963](https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf), Malaysia Bill, Fifth Schedule.
 
 The development figures require qualification. The $300 million for Sarawak was a planning objective subject to funding availability and a best-endeavours undertaking. The $200 million for North Borneo was an estimated requirement identified by its delegation, with the inadequacy of existing state resources acknowledged. They were not unconditional guarantees of fixed federal cash payments.
 
@@ -1134,7 +1135,7 @@ The early independence economy performed reasonably well. According to the First
 
 Source: First Malaysia Plan, Table 2-3.†
 
-Domestic demand was becoming a more important source of growth. Nevertheless, rubber and tin still represented approximately 55% of exports and 30% of GNP in 1965.†
+Domestic demand was becoming a more important source of growth. Nevertheless, rubber and tin still made up 62.2% of merchandise exports in 1965, down from 69% in 1960 ([Second Malaysia Plan, pp. 16, 20](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975)). Their export value was equal to about 27% of GNP, calculated from the same plan.
 
 #### Early manufacturing and import substitution
 
@@ -1235,7 +1236,7 @@ Manufacturing employment increased rapidly.
 | Manufacturing share of employment | 11.4% | 15.8% |
 | Government services workers | 396,600 | 710,100 |
 
-Source: Fourth Malaysia Plan, Table 4-6.†
+Source: [Fourth Malaysia Plan, p. 81](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/fourth-malaysia-plan-1981-1985), Table 4-6. The next plan revised the 1980 figures down, to 755,100 manufacturing workers and 658,200 in government services ([Fifth Malaysia Plan, p. 102](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)). Manufacturing's share of employment barely changed, at 15.7%.
 
 The expansion of electronics, garments and textiles brought increasing numbers of rural women into urban wage employment. This changed household incomes, migration patterns and the economic position of young women. At the same time, much early industrial employment consisted of repetitive, relatively low-skilled production work, with limited opportunities for advancement into management or product design.
 
@@ -1332,7 +1333,7 @@ Petroleum was only one component of the Borneo political economy. Timber was arg
 
 #### Sabah
 
-Sabah's timber economy grew spectacularly during the 1960s and early 1970s. As discussed earlier, the state captured approximately one-fifth of the international hardwood market by 1973. Sandakan developed into one of the world's leading timber-exporting ports. The commercial boom generated employment, business opportunities, state revenue and infrastructure investment. It also concentrated enormous value in the allocation of logging rights.
+Sabah's timber economy grew spectacularly during the 1960s and early 1970s. As discussed earlier, the state captured approximately one-fifth of the international hardwood market by 1973. In 1970 the state earned more than 60% of Malaysia's income from round timber exports ([Second Malaysia Plan, p. 14](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975)). Sandakan developed into one of the world's leading timber-exporting ports. The commercial boom generated employment, business opportunities, state revenue and infrastructure investment. It also concentrated enormous value in the allocation of logging rights.
 
 Because authority over forests remained substantially with the state government, political leaders possessed considerable influence over the distribution of these opportunities.
 
@@ -1385,13 +1386,17 @@ This is where the statistical evidence is strongest.
 | Sabah | — | 58.3% | 33.1% |
 | Sarawak | — | 56.5% | 31.9% |
 
-1970 covers Peninsular Malaysia only. Later figures include Sabah and Sarawak. These are historical official poverty measures and should not be directly compared with the revised poverty-line methodology introduced decades later.
+1970 covers Peninsular Malaysia only. Later figures include Sabah and Sarawak. For the Peninsula alone, poverty fell from 49.3% in 1970 to 39.6% in 1976 and 18.4% in 1984 ([Fifth Malaysia Plan, p. 86](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)). The 1970 survey also used a slightly different income measure.
+
+The 1976 column mixes two editions of the same data. The 37.7% national rate, like the urban and rural rates, comes from the Fourth Malaysia Plan, which put Sabah at 51.2% and Sarawak at 51.7% ([Fourth Malaysia Plan, pp. 43–44](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/fourth-malaysia-plan-1981-1985)). The Fifth Malaysia Plan revised the state rates upwards, to the figures in this table ([Fifth Malaysia Plan, p. 88](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)). Its household counts give a national rate of 42.4%, which is my calculation. That is the better match for the 1984 figures.
+
+These are historical official poverty measures and should not be directly compared with the revised poverty-line methodology introduced decades later.
 
 Source: Ministry of Economy, [historical poverty table](https://ekonomi.gov.my/sites/default/files/2020-02/Jadual%207%20-%20Insiden%20Kemiskinan%20Mengikut%20Kumpulan%20Etnik%2C%20Strata%20dan%20Negeri%2C%20Malaysia%2C%201970-2016_0.pdf).
 
 Between 1976 and 1984, using observations with national geographical coverage:
 
-- National poverty declined by 17 percentage points.
+- National poverty declined by about 22 percentage points on the revised figures, or 17 on the original ones.
 - Sabah's poverty rate declined by 25.2 percentage points.
 - Sarawak's declined by 24.6 percentage points.
 
@@ -1411,21 +1416,23 @@ A lower coefficient indicates a more equal income distribution ([Ministry of Eco
 
 #### Educational and occupational restructuring
 
-The policy also expanded Bumiputera access to education and professional occupations. The Fifth Malaysia Plan reported that Bumiputera representation across eight selected registered professional groups increased from approximately 15% in 1980 to 21% in 1984.† The groups included engineers, doctors, accountants, architects and lawyers, among others. At the same time, the government acknowledged that many Bumiputera workers remained concentrated in lower-paid occupations.
+The policy also expanded Bumiputera access to education and professional occupations. The Fifth Malaysia Plan reported that Bumiputera representation across eight selected registered professional groups increased from approximately 15% in 1980 to 21% in 1984 ([Fifth Malaysia Plan, p. 101](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)). The groups included engineers, doctors, accountants, architects and lawyers, among others. At the same time, the government acknowledged that many Bumiputera workers remained concentrated in lower-paid occupations.
 
 #### Corporate ownership
 
 The government estimated the following distribution of company share capital at par value.
 
-| Ownership category | 1980 | 1985 |
-| --- | --- | --- |
-| Bumiputera individuals and trust agencies | 12.5% | 17.8% |
-| Other Malaysian residents | 44.6% | 56.7% |
-| Foreign residents | 42.9% | 25.5% |
+| Ownership category | 1970 | 1980 | 1985 | NEP target for 1990 |
+| --- | --- | --- | --- | --- |
+| Bumiputera individuals and trust agencies | 2.4% | 12.5% | 17.8% | 30% |
+| Other Malaysian residents | 34.3% | 44.6% | 56.7% | 40% |
+| Foreign residents | 63.3% | 42.9% | 25.5% | 30% |
 
-Source: Fifth Malaysia Plan, Table 3-8. The 1985 figures were contemporary estimates.† Later compiled figures confirm the 42.9% foreign share for 1980 and put 1985 at 26.0% ([Jomo](https://cdn.unrisd.org/assets/library/papers/pdf-files/jomo-new-economic-policy.pdf)).
+Sources: 1970 and the target, [Third Malaysia Plan, p. 86](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/third-malaysia-plan-1976-1980), for Peninsular Malaysia only. 1980 and 1985, [Fifth Malaysia Plan](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf), Table 3-8, p. 107. The 1985 figures are the plan's estimates, made before the ownership survey for 1983–85 was available. Later compiled figures confirm the 42.9% foreign share for 1980 and put 1985 at 26.0% ([Jomo](https://cdn.unrisd.org/assets/library/papers/pdf-files/jomo-new-economic-policy.pdf)).
 
-These figures require care. Corporate share capital at par value is an imperfect measure of wealth. It excludes many assets, can understate the importance of highly valuable companies and raises classification questions concerning government and trust-agency holdings. Nevertheless, the broad direction is clear. Malaysian ownership increased substantially, and Bumiputera ownership grew considerably.
+These figures require care. Corporate share capital at par value is an imperfect measure of wealth. It excludes many assets, can understate the importance of highly valuable companies and raises classification questions concerning government and trust-agency holdings. Nevertheless, the broad direction is clear. Malaysian ownership increased substantially, and Bumiputera ownership grew considerably. By 1985 individuals held 10.1% of share capital and trust agencies 7.7%.
+
+The government already expected to miss its 30% target. The plan projected a Bumiputera share of 22.2% in 1990 ([Fifth Malaysia Plan, p. 122](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)). The share was still only 20.6% in 1995 ([Seventh Malaysia Plan, Malay edition, p. 67](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf)). Foreign ownership had already fallen below its 30% target by 1985, and the largest gain went to other Malaysians.
 
 #### The acquisition of Guthrie
 
@@ -1541,15 +1548,17 @@ The early 1980s brought the first major crisis of Malaysia's post-independence d
 | Agriculture share of GDP, 1970 | 29.0% |
 | Agriculture share of GDP, 1985 | 20.3% |
 | Real GDP growth, 1985 | Approximately −1% |
-| Unemployment, 1985 | Approximately 7.5% |
+| Unemployment, 1985 | 7.6% ([Fifth Malaysia Plan, p. 103](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf)) |
 
-Sources: World Bank, IMF and Fifth Malaysia Plan historical assessments. Sector shares follow the Fifth Malaysia Plan's contemporary statistical series.†
+Sources: World Bank and IMF historical assessments. Sector shares are from the [Fifth Malaysia Plan, Malay edition, p. 16](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf). The capital formation figure is unverified.†
+
+The plan itself did not see how bad 1985 was. It estimated growth of 2.8% for that year, and 5.8% a year for 1981–1985 ([Fifth Malaysia Plan, Malay edition, p. 46](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf)).
 
 Malaysia had industrialised substantially. However, its new economy remained exposed to external demand and increasingly vulnerable to financial pressures generated internally.
 
 #### The fiscal problem
 
-According to the Fifth Malaysia Plan's contemporary assessment, the budget deficit reached 18.7% of GNP in 1982, while the current account deficit reached 14.1%.† A later study, measuring the federal deficit against GDP, puts it at 16.7% for 1982 ([Aslam](https://www.intechopen.com/chapters/71401)). The government began expenditure restraint and structural adjustments from 1983. The IMF subsequently estimated that government debt reached approximately 83% of GDP in 1985.† Federal debt then peaked at 103% of GDP in 1986 ([Bank for International Settlements](https://www.bis.org/publ/bppdf/bispap20p.pdf)).
+According to the Fifth Malaysia Plan's contemporary assessment, the budget deficit reached 18.7% of GNP in 1982, while the current account deficit reached 14.1% ([Fifth Malaysia Plan, Malay edition, pp. 15, 176](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf)). By 1985 they had fallen to 8.2% and 3.1%. A later study, measuring the federal deficit against GDP, puts it at 16.7% for 1982 ([Aslam](https://www.intechopen.com/chapters/71401)). The government began expenditure restraint and structural adjustments from 1983. The IMF subsequently estimated that government debt reached approximately 83% of GDP in 1985.† Federal debt then peaked at 103% of GDP in 1986 ([Bank for International Settlements](https://www.bis.org/publ/bppdf/bispap20p.pdf)).
 
 Historical fiscal estimates vary between publications because of revisions, accounting conventions and differences between federal government and wider public-sector coverage. The overall conclusion is robust. Malaysia had entered the middle of the decade with serious fiscal and external financing pressures.
 
@@ -1559,7 +1568,7 @@ A UNU-WIDER historical study estimated that petroleum income tax and petroleum r
 
 #### The collapse of tin
 
-On 24 October 1985, the international tin market experienced a historic breakdown, resulting in the suspension of trading on the London Metal Exchange. By then, tin represented less than 3% of Malaysian merchandise exports.† Its collapse therefore had a much smaller national impact than it would have had several decades earlier. The regional consequences were nevertheless severe, particularly in Perak, where mine closures and employment losses damaged established commercial communities.
+On 24 October 1985, the international tin market experienced a historic breakdown, resulting in the suspension of trading on the London Metal Exchange. By then, tin represented only about 4% of Malaysian merchandise exports. That is my estimate from the plans: tin exports were worth $2,504 million in 1980 ([Fourth Malaysia Plan, p. 18](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/fourth-malaysia-plan-1981-1985)) and fell by 8.6% a year to 1985 ([Fifth Malaysia Plan, Malay edition, p. 53](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf)). Its collapse therefore had a much smaller national impact than it would have had several decades earlier. The regional consequences were nevertheless severe, particularly in Perak, where mine closures and employment losses damaged established commercial communities.
 
 This illustrates an important achievement of diversification. Malaysia had become sufficiently diversified to withstand the collapse of an industry that had once dominated its economy. Individual regions remained much more vulnerable than the national figures suggested.
 
@@ -1663,24 +1672,24 @@ The combination of domestic liberalisation and changing production costs across 
 
 ### 7.2 Malaysia becomes an industrial economy
 
-The transformation was exceptionally rapid. According to the Sixth Malaysia Plan, manufactured goods increased from 32.8% of merchandise exports in 1985 to 60.4% in 1990. By 1995, the Seventh Malaysia Plan placed their share at 79.6%.†
+The transformation was exceptionally rapid. Manufactured goods made up 32.1% of merchandise exports in 1985 ([Fifth Malaysia Plan, Malay edition, p. 265](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf)). The share reached 58.8% in 1990 and 79.6% in 1995 ([Seventh Malaysia Plan, Malay edition, p. 190](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf)).
 
 #### The transformation of the Malaysian economy
 
 | Indicator | 1985 | 1990 | 1995 |
 | --- | --- | --- | --- |
-| Manufactured goods as share of merchandise exports | 32.8% | 60.4% | 79.6% |
+| Manufactured goods as share of merchandise exports | 32.1% | 58.8% | 79.6% |
 | Manufacturing share of real GDP, contemporary series | — | 26.9% | 33.1% |
 | Electrical and electronics share of manufactured exports | — | 56.6% | 65.7% |
 | Electrical and electronics share of manufacturing value added | — | 23.7% | 30.3% |
 
-Sources include the Sixth and Seventh Malaysia Plans. The GDP figures use the contemporary national accounting series, which has subsequently been rebased.†
+Sources: Fifth Malaysia Plan for 1985, and [Seventh Malaysia Plan, Malay edition, pp. 39–42, 189–190](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf), for 1990 and 1995. The GDP figures use the national accounting series of the time, which has since been rebased.
 
 Real GDP growth averaged approximately 9.6% annually between 1991 and 1996, calculated from annual growth rates ([World Bank](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MY)). Malaysia had substantially escaped its traditional dependence on rubber and tin. Yet a new form of dependence was emerging.
 
 #### The electronics paradox
 
-In 1995, electrical and electronic products accounted for approximately RM96.9 billion in manufactured exports.† This was an enormous achievement for a country that had remained predominantly agricultural a generation earlier. However, gross export statistics record the entire value of an exported product, including imported components and intermediate inputs. Consider a simplified semiconductor production chain.
+In 1995, electrical and electronic products brought in about RM97 billion of manufactured exports, calculated from shares in the [Seventh Malaysia Plan, Malay edition, pp. 40, 190](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf). This was an enormous achievement for a country that had remained predominantly agricultural a generation earlier. However, gross export statistics record the entire value of an exported product, including imported components and intermediate inputs. Consider a simplified semiconductor production chain.
 
 | Production activity | Typical economic function |
 | --- | --- |
@@ -1776,7 +1785,7 @@ A company receiving preferential financing to become internationally competitive
 
 ### 7.6 Labour shortages and the return of large-scale migration
 
-The industrial boom eventually created labour shortages. As Malaysian workers moved into manufacturing, services, professional occupations and better-paying employment, plantations, construction companies and several labour-intensive industries increasingly recruited foreign workers. According to the Ministry of Finance, the Labour Force Survey recorded approximately 136,000 foreign workers in the early 1980s and 1.1 million by 2000.† Immigration records subsequently identified approximately 1.36 million legally employed foreign workers in July 2004.† These are different administrative and survey measures and should be interpreted accordingly.
+The industrial boom eventually created labour shortages. As Malaysian workers moved into manufacturing, services, professional occupations and better-paying employment, plantations, construction companies and several labour-intensive industries increasingly recruited foreign workers. According to the Ministry of Finance, the Labour Force Survey recorded approximately 136,000 foreign workers in the early 1980s and 1.1 million by 2000.† The Seventh Malaysia Plan implies that the total had already reached about 1.05 million by 1995: it counted 432,000 in agriculture, or 41% of all foreign workers ([Seventh Malaysia Plan, Malay edition, p. 164](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf)). Immigration records subsequently identified approximately 1.36 million legally employed foreign workers in July 2004.† These are different administrative and survey measures and should be interpreted accordingly.
 
 This represented a major transformation in Malaysia's relationship with migration. The colonial export economy had depended heavily on migrant labour. Industrial Malaysia increasingly found itself relying on another generation of migrant workers. The principal countries of origin now included Indonesia, Bangladesh and the Philippines, alongside other Asian economies.
 
@@ -1812,7 +1821,7 @@ Geography, population distribution, the structure of production, state-level gov
 
 #### Sarawak — industrialising through natural resources
 
-Sarawak followed a somewhat different trajectory. Timber remained commercially significant, while petroleum and natural gas supported an expanding industrial complex around Bintulu. Between 1990 and 1995, liquefied natural gas production increased from approximately 6.5 million tonnes to 11.9 million tonnes.† Japan and South Korea were principal export markets. Natural gas also increasingly supported domestic electricity generation and industrial processing. A major gas-to-liquids facility began operating in 1993.
+Sarawak followed a somewhat different trajectory. Timber remained commercially significant, while petroleum and natural gas supported an expanding industrial complex around Bintulu. Between 1990 and 1995, liquefied natural gas production increased from approximately 6.5 million tonnes to 11.9 million tonnes ([Seventh Malaysia Plan, Malay edition, p. 280](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf)). Japan and South Korea were principal export markets. Natural gas also increasingly supported domestic electricity generation and industrial processing. A major gas-to-liquids facility began operating in 1993.
 
 This represents an important qualification to descriptions of Sarawak as a purely extractive economy. Converting natural gas into LNG requires sophisticated engineering, extensive infrastructure, specialised maintenance and commercially complex international arrangements. Sarawak possessed genuine industrial capabilities. The difficulty concerned their distribution. Capital-intensive processing could generate enormous output without employing a correspondingly large proportion of Sarawak's population.
 
@@ -2023,7 +2032,16 @@ Sabah and Sarawak together accounted for approximately 73% of the increase in Ma
 
 Oil palm supported plantations, processing mills, logistics, construction and state government revenue. Yet the distributive characteristics of large-scale plantation agriculture were fundamentally different from those of labour-intensive industrialisation. A substantial proportion of operating profits could accrue to plantation owners and corporate shareholders. Migrant labour supplied much of the workforce. Machinery and specialised services could be purchased from outside the immediate district.
 
-The result was a regional economy capable of generating considerable commercial output without automatically producing widespread improvements in local household incomes. The Eighth Malaysia Plan estimated Sabah's GDP per capita, including Labuan in that historical series, at approximately 67% of the national average in 1995 and 63% in 2000. Sarawak's corresponding figures were approximately 86% and 88%.†
+The result was a regional economy capable of generating considerable commercial output without automatically producing widespread improvements in local household incomes. It had not always been behind. In 1975, during the timber boom, Sabah's GDP per person was 23% above the national average, and only Selangor's was higher.
+
+| GDP per person, Malaysia = 100 | 1971 | 1975 | 1980 | 1995† | 2000† |
+| --- | --- | --- | --- | --- | --- |
+| Sabah | 111 | 123 | 101 | 67 | 63 |
+| Sarawak | 78 | 90 | 75 | 86 | 88 |
+
+Sources: 1971 and 1980 calculated from the [Fourth Malaysia Plan, p. 102](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/fourth-malaysia-plan-1981-1985); 1975, [Third Malaysia Plan, p. 204](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/third-malaysia-plan-1976-1980); 1995 and 2000, Eighth Malaysia Plan, with Labuan counted in Sabah.† The plans use different price bases, so read this as a trend rather than an exact series.
+
+GDP per person measures output, not what households received, so the 1970s figures may include timber profits that left the state. But the reversal is large. Part of it was population growth. Between 1991 and 1995 Sabah's GDP per person fell by 0.8% a year while its population grew by 6.2% a year. The Seventh Malaysia Plan counted about one-fifth of the state's residents as non-citizens ([Seventh Malaysia Plan, Malay edition, p. 112](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf)).
 
 By 2007, Sabah's recorded poverty rate remained approximately 4.6 times the national rate.
 
@@ -3084,6 +3102,11 @@ The main datasets, the April 2026 World Bank report, the High Court judgment and
 - Ministry of Finance: [Fiscal Outlook and Federal Government Revenue Estimates 2027](https://www.investmalaysia.gov.my/media/p0gjttya/ministry-of-finance-fiscal-outlook-and-federal-government-revenue-estimates-2027.pdf).
 - Bank Negara Malaysia: [Quarterly Bulletin, third quarter 2026](https://www.bnm.gov.my/media/1pid54iv/qb26q3_en_book.pdf); [Is Malaysia Experiencing Premature Deindustrialisation?](https://www.bnm.gov.my/media/h0dnmabd/p3ba.pdf) (2019).
 - Malaysian Investment Development Authority: [approved investments, January–September 2026](https://www.mida.gov.my/media-release/malaysia-records-rm350-4-billion-in-approved-investments-in-the-first-nine-months-of-2026-up-20-7/); [National Semiconductor Strategy targets](https://www.mida.gov.my/?p=167458).
+- [Fifth Malaysia Plan, 1986–1990, Chapter III](https://ekonomi.gov.my/sites/default/files/2020-08/Chapter%20III%20-%20The%20New%20Economic%20Policy%20%20Progress%20and%20Prospects_compressed.pdf) (scanned copy; the key tables were read directly).
+- Malaysia Plans: [Second](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/second-malaysia-plan-1971-1975), [Third](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/third-malaysia-plan-1976-1980) and [Fourth](https://ekonomi.gov.my/en/economic-developments/development-plans/rmk/fourth-malaysia-plan-1981-1985), read from scanned copies; [Fifth](https://policy.asiapacificenergy.org/sites/default/files/5th%20MP_0.pdf) and [Seventh](https://policy.asiapacificenergy.org/sites/default/files/RM7.pdf), read in full-text Malay editions that leave out the tables.
+- Inter-Governmental Committee, [Report, 1962](https://sagc.sabah.gov.my/sites/default/files/law/IGCReport.pdf) (signed 27 February 1963).
+- [Malaysia Agreement 1963](https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf).
+- Colony of Sarawak, *Annual Reports* for 1947 to 1952 (bound volume, digitised by Google).
 - [First Malaysia Plan, 1966–1970](https://policy.asiapacificenergy.org/sites/default/files/1st%20Malaysia%20Plan.pdf).
 - [Petroleum Development Act 1974](https://faolex.fao.org/docs/pdf/mal38181.pdf).
 - [Federal Constitution, Tenth Schedule](https://sagc.sabah.gov.my/sites/default/files/law/TenthSchedule.pdf).
@@ -3144,7 +3167,7 @@ The main datasets, the April 2026 World Bank report, the High Court judgment and
 
 The draft draws on these authors and documents. I have not checked its claims against them, so use them to verify the points marked †.
 
-- Books and articles by John Drabble (the 2000 book), Kenneth Hall, Stephen Murphy, Paulo Jorge de Sousa Pinto, John Henry Walker, James Francis Warren, Paul Kratoska, Amarjit Kaur, W. G. Huff, Gregg Huff and Shinobu Majima, Lee Hwok-Aun, Peter Dauvergne, Regina Lim, Thomas Pepinsky and Michael Ross (the full book).
-- The Second to Eighth Malaysia Plans, the 1962 Inter-Governmental Committee Report, the Malaysia Agreement 1963, and the *Sarawak Annual Report 1951*.
+- Books and articles by John Drabble (the 2000 book, beyond its opening pages), Kenneth Hall, Stephen Murphy, Paulo Jorge de Sousa Pinto, John Henry Walker, James Francis Warren, Paul Kratoska, Amarjit Kaur, W. G. Huff, Gregg Huff and Shinobu Majima, Lee Hwok-Aun, Peter Dauvergne, Regina Lim, Thomas Pepinsky and Michael Ross (the full book).
+- The Sixth and Eighth Malaysia Plans.
 - Bank Negara Malaysia annual reports for 1998 and 2009, IMF country reports, and Malaysian Palm Oil Board statistics.
 - P.U. (A) 391/2026, the 2026 order on Sabah's special grant.
