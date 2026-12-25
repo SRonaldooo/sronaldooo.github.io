@@ -1,0 +1,14 @@
+---
+import { formatDate } from '../lib/posts.js';
+const { posts } = Astro.props;
+---
+{posts.length === 0 && <p class="meta">Nothing here yet.</p>}
+<ul class="posts">
+  {posts.map((p) => (
+    <li>
+      <a href={`/posts/${p.id}/`}>{p.data.title}</a>
+      <p>{p.data.description}</p>
+      <p class="meta">{formatDate(p.data.date)} · {p.data.topic}</p>
+    </li>
+  ))}
+</ul>

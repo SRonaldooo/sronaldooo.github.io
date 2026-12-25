@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts, slug } from '../../lib/posts.js';
+import { TOPICS } from '../../site.js';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return TOPICS.map((t) => ({
+    params: { topic: slug(t) },
+    props: { name: t, posts: posts.filter((p) => p.data.topic === t) },
+  }));
+}
+const { name, posts } = Astro.props;
+---
+<Base title={name}>
+  <h1>{name}</h1>
+  <PostList posts={posts} />
+</Base>

@@ -1,0 +1,28 @@
+---
+import { SITE_TITLE, SITE_DESCRIPTION, TOPICS } from '../site.js';
+import { slug } from '../lib/posts.js';
+import '../styles.css';
+const { title, description = SITE_DESCRIPTION } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} · ${SITE_TITLE}` : SITE_TITLE}</title>
+    <meta name="description" content={description} />
+    <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href="/rss.xml" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">{SITE_TITLE}</a>
+      <nav>
+        {TOPICS.map((t) => <a href={`/topics/${slug(t)}/`}>{t}</a>)}
+        <a href="/search/">Search</a>
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer>Personal views only. <a href="/rss.xml">RSS</a></footer>
+  </body>
+</html>
