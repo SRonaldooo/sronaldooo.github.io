@@ -1,5 +1,6 @@
 ---
 import { formatDate } from '../lib/posts.js';
+interface Props { posts: import('astro:content').CollectionEntry<'posts'>[] }
 const { posts } = Astro.props;
 ---
 {posts.length === 0 && <p class="meta">Nothing here yet.</p>}

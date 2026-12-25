@@ -5,7 +5,14 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "check:content": "node scripts/check-content.mjs",
+    "check:drafts": "node scripts/check-drafts.mjs",
+    "check:dist": "node scripts/check-dist.mjs",
+    "check:links": "node scripts/check-external-links.mjs",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
@@ -13,6 +20,11 @@
     "astro": "^7.5.3"
   },
   "devDependencies": {
-    "pagefind": "^1.6.0"
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "node-html-parser": "^9.0.23",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
   }
 }

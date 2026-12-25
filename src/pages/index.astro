@@ -2,9 +2,10 @@
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getPosts } from '../lib/posts.js';
-import { SITE_DESCRIPTION } from '../site.js';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../site.js';
 ---
 <Base>
+  <h1 class="visually-hidden">{SITE_TITLE}</h1>
   <p class="lede">{SITE_DESCRIPTION}</p>
   <PostList posts={await getPosts()} />
 </Base>
