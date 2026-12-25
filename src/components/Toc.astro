@@ -1,16 +1,17 @@
 ---
 // Chapter list for long posts: `##` headings, with their `###` sections folded underneath.
 // Must stay outside `data-pagefind-body`, or its text shows up in search results.
+interface Props { headings: import('astro').MarkdownHeading[] }
 const { headings } = Astro.props;
 
-const chapters = [];
+const chapters: (import('astro').MarkdownHeading & { sections: import('astro').MarkdownHeading[] })[] = [];
 for (const h of headings) {
   if (h.depth === 2) chapters.push({ ...h, sections: [] });
   else if (h.depth === 3) chapters.at(-1)?.sections.push(h);
 }
 
 // "Part 1: …" is a `##` like the numbered chapters below it, so tell them apart by their text.
-const kind = ({ text }) => (/^Part \d/.test(text) ? 'part' : /^\d+\. /.test(text) ? 'chapter' : undefined);
+const kind = ({ text }: { text: string }) => (/^Part \d/.test(text) ? 'part' : /^\d+\. /.test(text) ? 'chapter' : undefined);
 ---
 <nav aria-label="Contents">
   <details class="toc">
