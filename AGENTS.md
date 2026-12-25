@@ -19,7 +19,7 @@ npm run build                      # astro build, then the Pagefind index
 npm run preview                    # serve dist/, search works after a build
 ```
 
-There are no tests or linters. `npm run build` is the check: it must pass before every push.
+There are no tests or linters. `npm run build` is the check: it must pass before every push. CI runs it on every pull request.
 
 ## Layout
 
@@ -34,11 +34,13 @@ There are no tests or linters. `npm run build` is the check: it must pass before
 | `src/components/PostList.astro` | Post list used by the home, topic and tag pages |
 | `src/components/Toc.astro` | Chapter sidebar and its script, for posts with 5 or more `##` headings |
 | `src/styles.css` | All styles |
+| `.github/workflows/check.yml` | Build each pull request |
 | `.github/workflows/deploy.yml` | Build and deploy |
 
 ## Publishing
 
-- Every push to `main` deploys the site automatically. Show the owner the change and get a yes before pushing.
+- `main` only changes through pull requests. Work on a branch and open one. Don't merge it until the owner says so.
+- Merging into `main` deploys the site automatically. Show the owner the change and get a yes first.
 - Commits must use the SRonaldooo account. Check `git config user.name` and `git config user.email` first.
 
 ## Posts
