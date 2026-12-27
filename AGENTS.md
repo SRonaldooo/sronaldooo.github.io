@@ -71,7 +71,7 @@ type: research        # research, essay, guide or note
 featured: false
 status: developing    # developing, reviewed or archived
 language: en
-series: Name of series
+series: Name of series # adds previous/next links, in file-name order
 related: [hello]      # file names of published posts
 cover: /image.png     # in public/, also used as the social image
 ---

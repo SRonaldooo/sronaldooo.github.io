@@ -3,15 +3,18 @@ title: "Sabah history, part 8: The road to Malaysia, 1961–1963"
 description: How a colony became Sabah, what its leaders asked for, what was put in writing, and why the Philippines objected.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, malaysia agreement 1963, cobbold commission, philippine claim, self-determination]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 "We too have our pride, dear Tunku," Donald Stephens wrote in his own newspaper in 1961. To join Malaya while still a colony, he said, would mean "that we would merely cease to be British colonies and become Malayan colonies instead" ([quoted by Ginsari and Fernando](https://ejournal.um.edu.my/index.php/SEJARAH/article/download/9289/6588/18919), p. 183).
 
 Two years later Stephens signed the Malaysia Agreement and became Sabah's first chief minister.
 
-This chapter follows how that happened. It covers two arguments that have never ended. Did the people of North Borneo freely choose Malaysia? And did the Philippines have a better claim?
+This part follows how that happened. It covers two arguments that have never ended. Did the people of North Borneo freely choose Malaysia? And did the Philippines have a better claim?
 
 *Evidence: written records. For once, the key documents are public and I have read them: the Cobbold report, the Inter-Governmental Committee report, the Malaysia Agreement and the Manila Accord. The United Nations report of 1963 I know only through an official Australian summary.*
 
@@ -71,7 +74,7 @@ One financial term would matter sixty years later. Paragraph 24(8) says:
 
 In plain terms: take what the federal government collects from Sabah in a year. Subtract any part already handed to the state, and subtract what it would have collected in 1963. Sabah gets 40 per cent of what is left. It is not 40 per cent of all revenue, and it is not an oil royalty.
 
-The [Malaysia Agreement](https://sagc.sabah.gov.my/sites/default/files/law/AgreementRelatingToMalaysia.pdf) turned this into constitutional law, written as "two-fifths". It also required the two governments to review the grant at intervals. If they could not agree, an independent assessor would decide. Chapters 9 and 12 tell what happened next.
+The [Malaysia Agreement](https://sagc.sabah.gov.my/sites/default/files/law/AgreementRelatingToMalaysia.pdf) turned this into constitutional law, written as "two-fifths". It also required the two governments to review the grant at intervals. If they could not agree, an independent assessor would decide. Parts [9](/posts/sabah-history-09-state-politics/) and [12](/posts/sabah-history-12-2008-to-today/) tell what happened next.
 
 ## Saying yes
 
@@ -88,11 +91,11 @@ On 22 June 1962 the Philippines formally claimed North Borneo. Two months earlie
 
 **The Philippine case,** as Jovito Salonga put it to the British ([Lobrigo](https://law.upd.edu.ph/wp-content/uploads/2024/12/04-The-Sabah-Question-in-International-Law-Judge-Frank-E.-Lobrigo-ret..pdf)): the 1878 deed was a lease, which is why money was paid every year. Overbeck and Dent were private men and could not receive sovereignty. The Company could not own more than they did, and Britain could not get from the Company what it never had. So sovereignty stayed with Sulu and passed to the Philippines.
 
-**The case against:** the 1878 deed says the grant is for ever. In 1885 Spain, which then claimed Sulu, gave up any claim to North Borneo (both in chapter 4). Britain had governed openly since 1946, and the Company before it. By 1963 the people's own wishes counted too. I have not seen Britain's formal reply. The American record says only that Britain [rejected the Philippine arguments](https://history.state.gov/historicaldocuments/frus1961-63v23/d381).
+**The case against:** the 1878 deed says the grant is for ever. In 1885 Spain, which then claimed Sulu, gave up any claim to North Borneo (both in [part 4](/posts/sabah-history-04-deeds-and-concessions/)). Britain had governed openly since 1946, and the Company before it. By 1963 the people's own wishes counted too. I have not seen Britain's formal reply. The American record says only that Britain [rejected the Philippine arguments](https://history.state.gov/historicaldocuments/frus1961-63v23/d381).
 
 Frank Lobrigo, a retired Philippine judge, goes against his own country's official position. He argues that by 1962 the heirs held no sovereignty that they could give away, and that the claim would fail in international law. He also says Britain wrongly took the sultan's private property in 1946 and owes the people of Sulu an apology.
 
-**What the evidence supports:** chapter 4 showed that the wording of the 1878 deed can honestly be argued both ways. The later events are clearer. No Philippine or Sulu government had ruled North Borneo in the eighty years before 1962. No international court has ruled on who owns Sabah.
+**What the evidence supports:** [part 4](/posts/sabah-history-04-deeds-and-concessions/) showed that the wording of the 1878 deed can honestly be argued both ways. The later events are clearer. No Philippine or Sulu government had ruled North Borneo in the eighty years before 1962. No international court has ruled on who owns Sabah.
 
 In the [Manila Accord](https://treaties.un.org/doc/publication/unts/volume%20550/volume-550-i-8029-english.pdf) of 31 July 1963, ministers of Malaya, Indonesia and the Philippines agreed that including North Borneo in Malaysia "would not prejudice either the claim or any right thereunder" (paragraph 12). The three countries also promised to seek a "just and expeditious solution" by peaceful means. So the claim stayed open. Nobody admitted that it was right.
 
@@ -100,7 +103,7 @@ In the [Manila Accord](https://treaties.un.org/doc/publication/unts/volume%20550
 
 In the Manila Accord (paragraph 10), Indonesia and the Philippines said they would welcome Malaysia if the UN found that the people supported it. In August 1963 a UN team arrived. It did not hold a vote. It examined the recent elections and held hearings for about three weeks in the two territories.
 
-It reported that Malaysia had been a major election issue, that the elections were free and properly counted, and that a "sizable majority" was in favour ([Australian official summary](https://www.dfat.gov.au/about-us/publications/historical-documents/volume-25/Pages/101-cablegram-to-canberra)). The Secretary-General, U Thant, endorsed the report on 14 September. Indonesian and Philippine observers had arrived days late after a quarrel over numbers and visas. Indonesia stayed hostile, and chapter 9 picks up what followed.
+It reported that Malaysia had been a major election issue, that the elections were free and properly counted, and that a "sizable majority" was in favour ([Australian official summary](https://www.dfat.gov.au/about-us/publications/historical-documents/volume-25/Pages/101-cablegram-to-canberra)). The Secretary-General, U Thant, endorsed the report on 14 September. Indonesian and Philippine observers had arrived days late after a quarrel over numbers and visas. Indonesia stayed hostile, and [part 9](/posts/sabah-history-09-state-politics/) picks up what followed.
 
 One detail hurt the exercise. The new date for Malaysia, 16 September, was [fixed on 28 August](https://sagc.sabah.gov.my/sites/default/files/law/AgreementRelatingToMalaysia.pdf), while the team was still at work.
 
@@ -134,4 +137,4 @@ One detail hurt the exercise. The new date for Malaysia, 16 September, was [fixe
 
 - What do the UN team's own records say about its hearings in Sabah? I could not open the full report.
 - What did people in the interior tell the commission in their own words?
-- Was the claim settled by consent, by time, or by neither? Chapter 12 returns to it.
+- Was the claim settled by consent, by time, or by neither? [Part 12](/posts/sabah-history-12-2008-to-today/) returns to it.

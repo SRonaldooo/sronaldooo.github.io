@@ -3,9 +3,12 @@ title: "Sabah history, part 9: A state in the federation, 1963–1985"
 description: Three strong chief ministers, an oil agreement, a plane crash, refugees from a war next door, and the slow growth of distrust.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, federalism, petronas, double six, refugees, usno, berjaya]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 On the evening of 29 December 1963, armed men from the Indonesian side of the border attacked a small post at Kalabakan, near Tawau. They killed eight soldiers of the Royal Malay Regiment. Malaysia was not quite fifteen weeks old.
 
@@ -45,7 +48,7 @@ In July 1975 a new party, Berjaya, was formed with Razak's blessing. Harris Sall
 
 ## People from a war
 
-From the early 1970s, fighting in the southern Philippines drove many thousands of people across the sea to Sabah. They came from the Sulu region, whose people had moved around these waters for centuries (chapter 3).
+From the early 1970s, fighting in the southern Philippines drove many thousands of people across the sea to Sabah. They came from the Sulu region, whose people had moved around these waters for centuries ([part 3](/posts/sabah-history-03-brunei-sulu-and-the-peoples-between/)).
 
 How many came is uncertain:
 
@@ -54,7 +57,7 @@ How many came is uncertain:
 
 The refugees were given passes that let them work, and settlements were built with UN help. Indonesians came too, many of them for work.
 
-Sabah's population rose from about [636,000 in 1970 to 929,000 in 1980](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/1c98a65d-53c2-4f2c-986e-010c44cd2465/content) (Ationg, pp. 161 and 167). The royal commission's report prints a higher figure for 1980, 1,013,003. Many non-Muslim Sabahans came to fear that newcomers were being made citizens, and voters, to change who won elections. That accusation is the subject of chapter 11. The refugees themselves were running from a war.
+Sabah's population rose from about [636,000 in 1970 to 929,000 in 1980](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/1c98a65d-53c2-4f2c-986e-010c44cd2465/content) (Ationg, pp. 161 and 167). The royal commission's report prints a higher figure for 1980, 1,013,003. Many non-Muslim Sabahans came to fear that newcomers were being made citizens, and voters, to change who won elections. That accusation is the subject of [part 11](/posts/sabah-history-11-project-ic-and-the-royal-commission/). The refugees themselves were running from a war.
 
 ## Double Six
 
@@ -82,13 +85,13 @@ People call it a "royalty", but the Act says "cash payment".
 
 **The strongest case against:** a government in mourning gave up its oil, for good, within days of losing its leader. Joseph Pairin Kitingan, who signed as a witness, says the five per cent was never discussed in the state cabinet. In the same statement Harris called him "technically correct" on that point, but rejected his charge of acting like a dictator. Critics add that land and mining leases are on the constitution's [list of state powers](https://hrlibrary.law.umn.edu/research/malaysia-constitution.pdf).
 
-**What the evidence supports:** the agreement was signed very soon after the crash, by the chief minister of the day. The cabinet did not debate the rate. Whether the Act could lawfully reach oil under Sabah's sea bed is still argued. Chapter 12 brings that up to date.
+**What the evidence supports:** the agreement was signed very soon after the crash, by the chief minister of the day. The cabinet did not debate the rate. Whether the Act could lawfully reach oil under Sabah's sea bed is still argued. [Part 12](/posts/sabah-history-12-2008-to-today/) brings that up to date.
 
 ## Quiet changes
 
 Three other changes drew less notice at the time.
 
-- **The 40 per cent grant.** Chapter 8 explained the formula. After a first review, a 1970 order replaced it with fixed sums: RM20 million for 1969, RM21.5 million for 1970 and RM23.1 million for 1971. It had reached RM26.7 million by 1973, and stayed there, year after year, until 2019 ([Mazlianie Mohd Lan and Shad Saleem Faruqi](https://ijeas.um.edu.my/index.php/JMCL/article/download/61843/18386/171738)). The next review was due in 1974. Shad Saleem Faruqi has since written that [no proper review took place until 2021](https://rsis.edu.sg/wp-content/uploads/2026/04/CO26092.pdf).
+- **The 40 per cent grant.** [Part 8](/posts/sabah-history-08-road-to-malaysia/) explained the formula. After a first review, a 1970 order replaced it with fixed sums: RM20 million for 1969, RM21.5 million for 1970 and RM23.1 million for 1971. It had reached RM26.7 million by 1973, and stayed there, year after year, until 2019 ([Mazlianie Mohd Lan and Shad Saleem Faruqi](https://ijeas.um.edu.my/index.php/JMCL/article/download/61843/18386/171738)). The next review was due in 1974. Shad Saleem Faruqi has since written that [no proper review took place until 2021](https://rsis.edu.sg/wp-content/uploads/2026/04/CO26092.pdf).
 - **Article 1(2).** In 1963 the constitution listed "the States of Malaya" and "the Borneo States" [separately](https://sagc.sabah.gov.my/sites/default/files/law/AgreementRelatingToMalaysia.pdf). In 1976 Parliament merged them into [one list of thirteen](https://constitutionnet.org/news/restoring-constitutional-status-sabah-and-sarawak-first-step-long-journey-redemption). Many saw this as a [downgrading](https://constitutionnet.org/news/restoring-constitutional-status-sabah-and-sarawak-first-step-long-journey-redemption). The amendment changed a list. Whether it changed anything in law is argued over.
 - **Labuan.** In April 1984 the island became a [federal territory](https://hrlibrary.law.umn.edu/research/malaysia-constitution.pdf). Harris agreed to it. In [2017](https://freemalaysiatoday.com/category/nation/2017/10/30/harris-sabah-misled-into-ceding-labuan) he said it had been wrong, though based on what the state was told at the time: "We were misled." In [April 2026](https://www.dailyexpress.com.my/news/280241/exclusive-mahathir-asked-for-labuan-harris/) he said Mahathir Mohamad, then prime minister, had personally asked for it. There was no referendum.
 
@@ -102,7 +105,7 @@ Pairin, a Kadazan minister, broke with him in 1984. Pairin then easily won a by-
 
 In March 1985 Pairin registered a new party, Parti Bersatu Sabah (PBS). Mahathir [campaigned strongly](https://csmonitor.com/1986/0513/osaba.html) for Berjaya. In April PBS won. The [usual count](https://ajba.um.edu.my/index.php/jati/article/download/6739/4416/14538) is 26 seats for PBS, 16 for USNO and six for Berjaya (Yusoff, p. 29). The 26 include one member from a smaller party, Pasok, who joined PBS. Harris lost his own seat.
 
-Kadazan and Chinese voters had led the change, and Harris himself later said the vote was "partly anti-federal government" (Yusoff). What happened that night, and in the ten years after, is chapter 10.
+Kadazan and Chinese voters had led the change, and Harris himself later said the vote was "partly anti-federal government" (Yusoff). What happened that night, and in the ten years after, is [part 10](/posts/sabah-history-10-pbs-and-federal-power/).
 
 ## Sources
 

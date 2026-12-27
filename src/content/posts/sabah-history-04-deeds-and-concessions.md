@@ -3,11 +3,14 @@ title: "Sabah history, part 4: Deeds and concessions, 1865–1888"
 description: How two sultans, an American consul, a baron and a London merchant turned northern Borneo into a company's property on paper.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, north borneo, brunei, sulu, philippine claim]
 draft: false
 ---
 
-Between 1865 and 1888 northern Borneo was granted, sold on, granted again and placed under British protection. Almost every step was a document. This chapter follows those documents and what happened when their holders tried to use them.
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
+
+Between 1865 and 1888 northern Borneo was granted, sold on, granted again and placed under British protection. Almost every step was a document. This part follows those documents and what happened when their holders tried to use them.
 
 Most of the texts can be read in English on the [Sabah State Attorney-General's website](https://sagc.sabah.gov.my/?q=en/law-category/treaties-and-engagements-and-orders-page). The originals of the key grants were in Malay, and that turns out to matter.
 
@@ -75,7 +78,7 @@ A [translation made by Harold Conklin](https://www.reaganlibrary.gov/public/2023
 - In [1903](https://sagc.sabah.gov.my/sites/default/files/law/ConfirmationBySultanOfSuluOfCessionOfCertainIslands.pdf) a later sultan confirmed that nearby islands "were included in the cession". That text too is a translation.
 - In 1939 a North Borneo court described the 1878 deed as a "complete and irrevocable grant of territory and the right reserved was only the right to an annual payment". The remark was a side comment in a case about who should inherit the payments ([Philippine Yearbook article](https://law.upd.edu.ph/wp-content/uploads/2024/12/04-The-Sabah-Question-in-International-Law-Judge-Frank-E.-Lobrigo-ret..pdf), pp. 89–90).
 
-**What the evidence supports:** the document gave permanent control in return for a permanent yearly payment. It does not fit neatly into the English words "sale" or "lease". Whether sovereignty passed is a legal question that no international court has decided. What later treaties and votes did to it is a separate matter, covered in chapter 8.
+**What the evidence supports:** the document gave permanent control in return for a permanent yearly payment. It does not fit neatly into the English words "sale" or "lease". Whether sovereignty passed is a legal question that no international court has decided. What later treaties and votes did to it is a separate matter, covered in [part 8](/posts/sabah-history-08-road-to-malaysia/).
 
 ## What happened on the ground
 
@@ -125,7 +128,7 @@ On 12 May 1888 the [protectorate agreement](https://sagc.sabah.gov.my/sites/defa
 - They tied it to yearly payments to Brunei and Sulu. The payments to Sulu's heirs would still cause trouble in the 21st century.
 - They did not give it control. Many west-coast rivers were outside the grants, and the interior had never been ruled by either sultan.
 
-In 1888 most people in the new "State of North Borneo" had probably never met one of its officers. When they did, it was usually about tax. That is where chapter 5 begins.
+In 1888 most people in the new "State of North Borneo" had probably never met one of its officers. When they did, it was usually about tax. That is where [part 5](/posts/sabah-history-05-company-rule-labour-and-resistance/) begins.
 
 ## Sources
 

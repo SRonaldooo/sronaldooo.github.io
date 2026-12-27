@@ -2,13 +2,14 @@
 title: "The economic history of Malaysia, c. 1400–2026"
 description: How trade, colonial rule, redistribution and industry shaped Malaysia's economy, and why it has not moved further up the income ladder.
 date: 2026-12-25
+updated: 2026-12-27
 topic: History
 tags: [malaysia, economics, sabah, sarawak]
 ---
 
 This is a long economic history of the land that is now Malaysia, from the Melaka Sultanate to December 2026. It asks one question: why is Malaysia's economy shaped the way it is, and why has it not moved further up the income ladder?
 
-*It was drafted with one AI research tool, then fact-checked and completed with another. Links next to a claim show what it was checked against. A dagger (†) marks a figure that could not be checked. Passages with neither are general narrative that was not checked line by line. Data run to 25 December 2026.*
+*It was drafted with one AI research tool, then fact-checked and completed with another. Links next to a claim show what it was checked against. A dagger (†) marks a figure that could not be checked. Passages with neither are general narrative that was not checked line by line. Data run to 25 December 2026. The political news in section 10.12 runs to 27 December.*
 
 ## The bottom line
 
@@ -2002,7 +2003,7 @@ Between the mid-1990s and the mid-2000s, Malaysia experienced a geographical tra
 | Sarawak | 140,000 ha | 330,000 ha | 543,000 ha | 288% |
 | Malaysia | 2,692,000 ha | 3,377,000 ha | 4,051,000 ha | 50% |
 
-Source: Malaysian Palm Oil Board figures. The 2000 and 2005 areas match those reproduced in a Universiti Malaysia Sarawak study ([UNIMAS](https://ir.unimas.my/id/eprint/23936/2/Grace.pdf)). The 1996 areas, and so the growth column, are unverified.†
+Source: Malaysian Palm Oil Board figures. The 2000 and 2005 areas match those reproduced in a Universiti Malaysia Sarawak thesis. Its full file is now locked, so the link goes to its [library record](https://ir.unimas.my/id/eprint/23936/). The 1996 areas, and so the growth column, are unverified.†
 
 Sabah and Sarawak together accounted for approximately 73% of the increase in Malaysia's oil palm planted area between 1996 and 2005. By 2005, Sabah produced approximately 5.33 million tonnes of crude palm oil, accounting for more than one-third of national production.† This was one of the most consequential geographical shifts in Malaysian economic history since the expansion of rubber cultivation.
 
@@ -2284,7 +2285,7 @@ The government also maintained direct household assistance through programmes su
 
 **Contested.** Supporters argued that a broad consumption tax provided a comparatively reliable revenue source, improved the documentation of transactions and reduced dependence on petroleum. Opponents argued that GST increased the cost of living, imposed administrative burdens on businesses and created difficulties when companies experienced delays in receiving input tax refunds. Consumption taxes can also place considerable pressure on low-income households because such households generally spend a larger proportion of their income.
 
-The distributional effect depends on exemptions, zero-rating, administrative efficiency and the design of compensating transfers. Following Pakatan Harapan's victory in 2018, GST was initially zero-rated and subsequently replaced with SST. The IMF estimated the resulting revenue shortfall at 1.2% of GDP in 2018 and also pointed to outstanding tax refunds ([IMF](https://www.imf.org/-/media/files/publications/cr/2019/1mysea2019001.pdf.md)).
+The distributional effect depends on exemptions, zero-rating, administrative efficiency and the design of compensating transfers. Following Pakatan Harapan's victory in 2018, GST was initially zero-rated and subsequently replaced with SST. The IMF estimated the resulting revenue shortfall at 1.2% of GDP in 2018 and also pointed to outstanding tax refunds ([IMF](https://www.imf.org/-/media/files/publications/cr/2019/1mysea2019001.pdf)).
 
 **My assessment — high confidence:** Malaysia had a legitimate structural need for broader and more reliable taxation. A well-administered GST accompanied by effective household compensation was economically defensible. The political circumstances surrounding its introduction were much less favourable. Citizens were being asked to contribute more visibly to government revenue while increasingly serious allegations concerning the management of public money were emerging.
 
@@ -2298,7 +2299,7 @@ In April 2016, Parliament's Public Accounts Committee identified weaknesses in 1
 
 #### The financial consequences
 
-The Malaysian Ministry of Finance provided the following accounting in September 2026.
+The Malaysian Ministry of Finance provided the following accounting in October 2026.
 
 | Item | Amount |
 | --- | --- |
@@ -2306,9 +2307,9 @@ The Malaysian Ministry of Finance provided the following accounting in September
 | Amount already paid | RM42.5 billion |
 | Outstanding obligations | RM8.9 billion |
 | Asset recovery proceeds | RM31.3 billion |
-| Estimated remaining net government burden | Approximately RM20 billion |
+| Estimated remaining net government burden | RM20.1 billion |
 
-Source: Ministry of Finance, 13 September 2026, as reported by [The Edge](https://theedgemalaysia.com/node/817875). The ministry repeated the figures in October ([Malay Mail](https://www.malaymail.com/news/malaysia/2026/10/23/1mdb-debt-in-2026-rm425b-paid-but-rm201b-still-remains/240241)).
+Source: Ministry of Finance, written reply to Parliament, 22 October 2026, as reported by [Bernama](https://bernama.com/en/news.php?id=2624347) and [Malay Mail](https://www.malaymail.com/news/malaysia/2026/10/23/1mdb-debt-in-2026-rm425b-paid-but-rm201b-still-remains/240241). The last figure assumes that nothing more is recovered.
 
 These figures require careful interpretation. The amount allegedly misappropriated, the company's outstanding liabilities, recovered assets and the government's remaining financial burden measure different things. Adding them together would substantially overstate the loss. On 26 December 2025, the High Court convicted Najib on 25 charges in the principal 1MDB criminal case, four of abuse of power and 21 of money laundering. It imposed a fifteen-year prison sentence and a fine of RM11.4 billion. He appealed, and on 2 December 2026 he was given 90 more days to file his petition ([Malaysiakini](https://www.malaysiakini.com/news/890325-najib-gets-90-more-days-to-file-1mdb-appeal-due-to-mountain-of-case-records)).
 
@@ -2374,7 +2375,7 @@ Sabah's economic strategy continued to rely on several principal industries.
 
 Tourism became particularly important because its benefits could reach a wider range of locally owned enterprises. Hotels, restaurants, transport operators, guides, retailers, diving companies and small accommodation providers could participate in tourism without the capital requirements associated with petroleum development. Sabah's international airports, marine environments, mountain landscapes and biological diversity provided considerable comparative advantages. The state also attracted significant domestic tourism expenditure.
 
-Domestic tourism receipts in Sabah reached RM8.1 billion in 2019 ([DOSM](https://v1.dosm.gov.my/v1/index.php?r=column/cthemeByCat&cat=472&bul_id=UVZoQXZWUmhUaGxadW95RWdBL2QxZz09&menu_id=b0pIV1E3RW40VWRTUkZocEhyZ1pLUT09)), up from RM6.85 billion in 2017.† Tourism offered a useful diversification strategy, although its dependence on mobility and relatively labour-intensive services would become painfully apparent during the pandemic.
+Domestic tourism receipts in Sabah reached RM8.1 billion in 2019 ([DOSM](https://www.dosm.gov.my/portal-main/release-content/domestic-tourism-survey-2019--by-state)), up from RM6.85 billion in 2017.† Tourism offered a useful diversification strategy, although its dependence on mobility and relatively labour-intensive services would become painfully apparent during the pandemic.
 
 #### A structural contrast
 
@@ -2859,7 +2860,9 @@ The original NEP diagnosis remains relevant in important respects. The economic 
 
 Malaysia's contemporary government operates within a much more competitive political environment than the administrations that directed industrialisation during the 1970s, 1980s and 1990s. Federal coalition formation increasingly depends on parties representing Sabah and Sarawak. This gives the Borneo states greater opportunities to negotiate fiscal transfers, infrastructure commitments and the implementation of constitutional arrangements. It also creates competing pressures over taxation, public expenditure and redistribution.
 
-On 21 December 2026, Barisan Nasional withdrew its support for Anwar's government and announced that its ministers would resign ([Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946)). The next day Anwar rejected calls for an early election and said 126 members of the 222-seat parliament still backed him, with the Sarawak and Sabah coalitions central to that number ([OODA Loop](https://oodaloop.com/briefs/cyber/barisan-nasional-withdraws-support-from-anwar-ibrahims-government-ministers-to-resign/)). The eventual economic consequences remain uncertain.
+On 21 December 2026, Barisan Nasional withdrew its support for Anwar's government and announced that its ministers would resign ([Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946)). The next day Anwar rejected calls for an early election and said 126 members of the 222-seat parliament still backed him, with the Sarawak and Sabah coalitions central to that number ([OODA Loop](https://oodaloop.com/briefs/cyber/barisan-nasional-withdraws-support-from-anwar-ibrahims-government-ministers-to-resign/)).
+
+On 27 December, after an audience with the king, Barisan Nasional's chairman, Ahmad Zahid Hamidi, said the king had decreed that he and the coalition's other ministers resume their duties. At least two of them had already said they would stay. Zahid also said the king had decreed a general election by June 2027 ([Malaysiakini](https://www.malaysiakini.com/news/917257-zahid-bn-ministers-deputy-ministers-to-return-to-govt)). Anwar answered that appointing ministers and dissolving Parliament are matters for the prime minister's advice and the king's jurisdiction. He was due to see the king on 28 December ([Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655)). The eventual economic consequences remain uncertain.
 
 Political competition can improve accountability, encourage transparency and strengthen the bargaining position of previously marginalised regions. Frequent government instability can also make lengthy structural reforms more difficult to sustain. The central challenge is whether Malaysia can develop sufficiently durable public institutions to maintain coherent economic policies across changes of government. Continued reliance on particular political leaders to coordinate economic development becomes increasingly risky as the political system grows more competitive.
 
@@ -3011,7 +3014,7 @@ Spending on research shows the result. Korea spent 4.94% of GDP on research and 
 | 2020 | Pandemic | GDP falls 5.5% and savings are drawn down |
 | 2024 | National Semiconductor Strategy | A new attempt at upgrading |
 | 2025 | High Court rules on Sabah's special grant | The 40% formula returns to national politics |
-| 2026 | Export surge, grant order and coalition crisis | Growth and political risk rise together |
+| 2026 | Export surge, grant order, and Barisan Nasional's exit and announced return to government | Growth and political risk rise together |
 
 ### 11.4 What best explains today's economy, ranked
 
@@ -3120,11 +3123,11 @@ The main datasets, the April 2026 World Bank report, the High Court judgment and
 **News and company statements, for events in 2024–2026**
 
 - [BusinessToday](https://www.businesstoday.com.my/2026/04/06/court-of-appeal-grants-putrajaya-stay-in-sabah-special-grant-dispute/), [The Star](https://www.thestar.com.my/news/nation/2026/12/02/court-of-appeal-sets-march-24-2027-for-sabah-40-entitlement-appeal-ruling), [Jesselton Times](https://jesseltontimes.com/2026/10/23/do-not-weaponise-ma63-for-political-attacks-against-pm-pmx-achieves-significant-progress-mustapha-sakmud/), [Newswav](https://newswav.com/article/sabah-never-relinquished-40pc-revenue-rights-says-masidi-A2612_YEPgcP) and [Sabah Media](https://sabahmedia.com/2025/11/07/court-rules-for-sabahs-40-entitlement/) on Sabah's special grant.
-- The Edge on [1MDB](https://theedgemalaysia.com/node/817875), [Sarawak gas](https://theedgemalaysia.com/node/830237) and [SMJ](https://theedgemalaysia.com/node/664538).
+- The Edge on [Sarawak gas](https://theedgemalaysia.com/node/830237) and [SMJ](https://theedgemalaysia.com/node/664538).
 - [The Borneo Post](https://www.theborneopost.com/2026/12/20/petros-petronas-dispute-two-issues-settled-only-commercial-matters-left-says-ibrahim-baki/) on Sarawak gas.
-- Malay Mail on [1MDB](https://www.malaymail.com/news/malaysia/2026/10/23/1mdb-debt-in-2026-rm425b-paid-but-rm201b-still-remains/240241) and [Barisan Nasional's exit](https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946). [OODA Loop](https://oodaloop.com/briefs/cyber/barisan-nasional-withdraws-support-from-anwar-ibrahims-government-ministers-to-resign/) on Anwar's response.
-- [Malaysiakini](https://www.malaysiakini.com/news/890325-najib-gets-90-more-days-to-file-1mdb-appeal-due-to-mountain-of-case-records) on Najib's appeal.
-- [Bernama](https://bernamabiz.com/news.php?id=2572458) on diesel prices. [The Thaiger](https://thethaiger.com/news/business/malaysia-high-income-threshold-gap-narrows-to-71-minister-says) on the disputed income figure.
+- Malay Mail on [1MDB](https://www.malaymail.com/news/malaysia/2026/10/23/1mdb-debt-in-2026-rm425b-paid-but-rm201b-still-remains/240241) and [Barisan Nasional's exit](https://www.malaymail.com/news/malaysia/2026/12/21/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/247946). [OODA Loop](https://oodaloop.com/briefs/cyber/barisan-nasional-withdraws-support-from-anwar-ibrahims-government-ministers-to-resign/) and [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655) on Anwar's responses.
+- [Malaysiakini](https://www.malaysiakini.com/news/890325-najib-gets-90-more-days-to-file-1mdb-appeal-due-to-mountain-of-case-records) on Najib's appeal and [Barisan Nasional's announced return](https://www.malaysiakini.com/news/917257-zahid-bn-ministers-deputy-ministers-to-return-to-govt).
+- Bernama on [diesel prices](https://bernamabiz.com/news.php?id=2572458) and [1MDB](https://bernama.com/en/news.php?id=2624347). [The Thaiger](https://thethaiger.com/news/business/malaysia-high-income-threshold-gap-narrows-to-71-minister-says) on the disputed income figure.
 - [Infineon](https://www.infineon.com/press-release/2024/infxx202408-133) on Kulim. [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/east-asia-s-manufacturing-escalator-has-slowed-ai-alone-will-not-restart-it) on data centre jobs.
 
 **Added in the second round of checks**
@@ -3133,7 +3136,7 @@ The main datasets, the April 2026 World Bank report, the High Court judgment and
 - DOSM: [household income summary sheet, 2024](https://www.dosm.gov.my/uploads/release-content/file_20260312153156.pdf); [Domestic Tourism Survey 2021](https://www.dosm.gov.my/uploads/publications/20221005115617.pdf).
 - Ministry of Finance: [EPF withdrawals](https://www.mof.gov.my/portal/en/news/press-citations/rm145-bln-epf-savings-withdrawn-under-covid-related-withdrawal-programmes) (2022); [Fiscal Updates 2017](https://www.mof.gov.my/portal/arkib/fiscal/2017/FISCAL_UPDATES_2017.pdf).
 - Bank Negara Malaysia, [governor's speech on the 1998 annual report](https://www.bnm.gov.my/-/governor-tan-sri-ali-abul-hassan-s-speech-at-the-1998-annual-report-press-conference).
-- IMF, [2019 Article IV report on Malaysia](https://www.imf.org/-/media/files/publications/cr/2019/1mysea2019001.pdf.md).
+- IMF, [2019 Article IV report on Malaysia](https://www.imf.org/-/media/files/publications/cr/2019/1mysea2019001.pdf).
 - MIDA, [Arm partnership](https://www.mida.gov.my/media-release/mida-and-arm-limited-forge-agreement-to-boost-malaysias-semiconductor-industry/) (2025), and Invest Malaysia, [2026 update](https://www.investmalaysia.gov.my/resources/latest-announcements/government-strengthens-national-ic-design-capability-through-malaysia-arm-strategic-partnership/).
 - Premier of Sarawak, [statement on PETRONAS's sales tax payment](https://premier.sarawak.gov.my/web/subpage/speeches_view/88) (2020).
 - Masbaka, M. (2023). [The Study of Cargoes from Tanjung Simpang Mengayau Wreck and Jade Dragon Wreck, Kudat, Sabah](https://eprints.usm.my/60446/). PhD thesis, Universiti Sains Malaysia.

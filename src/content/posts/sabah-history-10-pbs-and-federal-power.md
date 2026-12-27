@@ -3,9 +3,12 @@ title: "Sabah history, part 10: PBS and federal power, 1985–2008"
 description: A midnight swearing-in, a year of bombs, detentions without trial, a government lost in four weeks, and a chief minister's chair that changed hands every two years.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, pbs, pairin, umno, federalism, internal security act]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 In the early hours after the state election of April 1985, two party leaders went to see Sabah's governor. Between them they had lost. Their parties held 22 of the 48 elected seats. Before dawn one of them, Tun Mustapha, had been sworn in as chief minister.
 
@@ -38,7 +41,7 @@ His government pressed a list of demands (pp. 33–36):
 - action on illegal immigration;
 - respect for the Twenty Points.
 
-**The strongest case for the PBS view:** Sabah had helped to found Malaysia as a partner, on the terms of the Twenty Points (chapter 8). These were promises or fair shares, not favours. Sabah had oil, yet it was poor. In 1989 the official [poverty rate](https://ekonomi.gov.my/sites/default/files/2020-02/Jadual%207%20-%20Insiden%20Kemiskinan%20Mengikut%20Kumpulan%20Etnik%2C%20Strata%20dan%20Negeri%2C%20Malaysia%2C%201970-2016_0.pdf) was 29.7 per cent in Sabah and 16.5 per cent in Malaysia.
+**The strongest case for the PBS view:** Sabah had helped to found Malaysia as a partner, on the terms of the Twenty Points ([part 8](/posts/sabah-history-08-road-to-malaysia/)). These were promises or fair shares, not favours. Sabah had oil, yet it was poor. In 1989 the official [poverty rate](https://ekonomi.gov.my/sites/default/files/2020-02/Jadual%207%20-%20Insiden%20Kemiskinan%20Mengikut%20Kumpulan%20Etnik%2C%20Strata%20dan%20Negeri%2C%20Malaysia%2C%201970-2016_0.pdf) was 29.7 per cent in Sabah and 16.5 per cent in Malaysia.
 
 **The strongest case for the federal view:** a federation shares its resources. If oil states kept half, states without oil would lose. Federal leaders also accused PBS of treating Muslim officials unfairly and of stirring up feeling against the rest of the country. USNO said only three of 180 state scholarships in 1985 went to Muslims. Pairin replied that the number was eighty. One senior PBS leader did admit that some transfers of officials had been arbitrary (p. 34).
 
@@ -114,7 +117,7 @@ PBS governed for nine years and won four state elections in a row: 1985, 1986, 1
 
 Two things are true at once. The federal government used its full weight against an elected state government, through money, courts, detention and party-building. And Sabah's politicians made choices of their own. Pairin broke with BN in 1990 at the moment when it hurt BN most. The people who crossed in 1994 were Sabahans.
 
-One accusation from these years has been left out so far: that identity cards were given to foreigners to change who won. It has its own chapter next.
+One accusation from these years has been left out so far: that identity cards were given to foreigners to change who won. It has [its own part](/posts/sabah-history-11-project-ic-and-the-royal-commission/) next.
 
 ## Sources
 

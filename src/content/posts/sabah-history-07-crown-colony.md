@@ -3,9 +3,12 @@ title: "Sabah history, part 7: Crown Colony, 1946–1961"
 description: Britain bought a ruined territory from a company, rebuilt its towns, opened its forests, and left politics until very late.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, north borneo, colony, timber, kadazan]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 On 15 July 1946 the people of North Borneo changed rulers for the second time in five years. No one held a vote. A company sold the country and a government bought it.
 
@@ -17,7 +20,7 @@ The seventeen years of colonial rule that followed are easy to skip, because the
 
 After the Japanese surrender, North Borneo was under military government. The Company was selling up. It turned down an offer of [£2,100,000](https://content.time.com/time/magazine/article/0,9171,803760,00.html) and then agreed to let an arbitrator set the price. The agreement was signed on 26 June 1946.
 
-The [Cession Order](https://sagc.sabah.gov.my/?q=en/law-category/treaties-and-engagements-and-orders-page) that followed said the Crown should have "full sovereign rights over, and title to, the territory". It joined Labuan to the new colony. *Time* reported that descendants of the Sultan of Sulu were already raising claims. Chapter 8 returns to them.
+The [Cession Order](https://sagc.sabah.gov.my/?q=en/law-category/treaties-and-engagements-and-orders-page) that followed said the Crown should have "full sovereign rights over, and title to, the territory". It joined Labuan to the new colony. *Time* reported that descendants of the Sultan of Sulu were already raising claims. [Part 8](/posts/sabah-history-08-road-to-malaysia/) returns to them.
 
 What did local people think? A minister told the House of Lords that [all communities would welcome the change](https://api.parliament.uk/historic-hansard/lords/1946/jun/19/british-north-borneo). His source was the chief civil affairs officer. Viscount Cranborne asked if that was the officer's own view or if anyone had consulted the public. The minister said he was "not in a position to say", but that some Borneo representatives in Britain for the Victory Parade had spoken in the same sense.
 
@@ -65,7 +68,7 @@ The colony was short of workers, and it looked for them abroad:
 - Filipinos came to east coast ports to trade and work. In 1954 the government's estimate was [between 6,000 and 7,000](https://api.parliament.uk/historic-hansard/written_answers/1954/may/26/north-borneo-filipinos), though it said it had no reliable figures.
 - By 1957 most new workers were Indonesians from Timor and Sulawesi.
 
-This matters for later chapters. Arguments about migration are often dated from the 1970s. But people were crossing these borders for work long before that, and the colonial government invited many of them.
+This matters for later parts. Arguments about migration are often dated from the 1970s. But people were crossing these borders for work long before that, and the colonial government invited many of them.
 
 Most Chinese residents were not newcomers. Two-thirds had been born in the territory by 1951. Local people were also changing how they lived. By 1957 indigenous workers made up about half the labour force, and villagers were moving from the interior to the coast.
 
@@ -83,7 +86,7 @@ Politics grew first through newspapers and clubs. Donald Stephens, a Kadazan of 
 
 Not everyone wanted it. Many Dusuns saw "Kadazan" as a label for the coastal elite. When Stephens later asked all non-Muslim native groups to take the name, some Murut leaders agreed in writing, but many Dusun leaders protested. The 1960 census counted [145,229 Dusuns](https://en.wikisource.org/wiki/Report_of_the_Commission_of_Enquiry,_North_Borneo_and_Sarawak,_1962/Chapter_2).
 
-**For the new name:** a people split into many small groups needed one name to be heard. **Against it:** the name came from one district and was being put on others. Both arguments continued for decades. Chapter 9 follows them.
+**For the new name:** a people split into many small groups needed one name to be heard. **Against it:** the name came from one district and was being put on others. Both arguments continued for decades. [Part 9](/posts/sabah-history-09-state-politics/) follows them.
 
 ### Which future?
 
