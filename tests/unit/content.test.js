@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { slug, normalizeTags, assertValidPosts, readingStats, jsonLd, isCalendarDate } from '../../src/lib/content.js';
+import { slug, normalizeTags, assertValidPosts, readingStats, jsonLd, isCalendarDate, seriesNeighbours } from '../../src/lib/content.js';
 
 test('slug keeps the existing URLs', () => {
   for (const [name, expected] of [['History', 'history'], ['Tech', 'tech'], ['malaysia', 'malaysia'], ['sarawak', 'sarawak']])
@@ -56,4 +56,14 @@ test('jsonLd cannot close its script element', () => {
 test('isCalendarDate rejects dates that do not exist', () => {
   assert.equal(isCalendarDate('2026-12-25'), true);
   assert.equal(isCalendarDate('2026-02-30'), false);
+});
+
+test('seriesNeighbours follows file names and ignores other posts', () => {
+  const make = (id, series) => ({ id, data: { series } });
+  const [a, b, c, other] = [make('s-01', 'S'), make('s-02', 'S'), make('s-10', 'S'), make('s-03')];
+  const posts = [c, other, a, b];
+  assert.deepEqual(seriesNeighbours(posts, a), { previous: undefined, next: b });
+  assert.deepEqual(seriesNeighbours(posts, b), { previous: a, next: c });
+  assert.deepEqual(seriesNeighbours(posts, c), { previous: b, next: undefined });
+  assert.deepEqual(seriesNeighbours(posts, other), {});
 });

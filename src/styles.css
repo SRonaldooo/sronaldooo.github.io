@@ -14,6 +14,10 @@ h1, h2, h3 { line-height:1.25; }
 .visually-hidden { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .meta { font-size:.9rem; margin:.25rem 0; }
 .tag { margin-right:.75rem; }
+.series { justify-content:space-between; gap:1rem; margin:2rem 0 1rem; padding-top:1rem; border-top:1px solid var(--line); }
+.series a { flex:1 1 14rem; }
+.series a[rel="next"] { text-align:right; }
+.series span { display:block; color:var(--muted); font-size:.85rem; }
 .posts { list-style:none; padding:0; }
 .posts li { padding:1rem 0; border-bottom:1px solid var(--line); }
 .posts li > a { font-size:1.3rem; }

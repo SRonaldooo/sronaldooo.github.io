@@ -1,15 +1,18 @@
 ---
-title: "Sabah history, part 2: Sabah's first written records: trade and guesswork, 977–1521"
+title: "Sabah history, part 2: First written records, trade and guesswork, 977–1521"
 description: Chinese, Javanese and European writers describe northern Borneo from the 10th century on, but rarely say exactly which part they mean.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, borneo, brunei, trade]
 draft: false
 ---
 
-Writing about northern Borneo begins in the 10th century. It was written by outsiders, usually far away, who were interested in goods, tribute and sailing directions. None of the records used in this chapter was written by someone living in what is now Sabah.
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
-So this chapter keeps the types of evidence apart, as chapter 1 did. Written records come first, then shipwrecks and pottery, then languages, then the stories people tell.
+Writing about northern Borneo begins in the 10th century. It was written by outsiders, usually far away, who were interested in goods, tribute and sailing directions. None of the records used in this part was written by someone living in what is now Sabah.
+
+So this part keeps the types of evidence apart, as [part 1](/posts/sabah-history-01-prehistory-and-early-peoples/) did. Written records come first, then shipwrecks and pottery, then languages, then the stories people tell.
 
 ## Boni: a name without a fixed place
 
@@ -92,7 +95,7 @@ It is a strange first record. Pigafetta says nothing of anyone living there. Yet
 
 The Sama-Bajau languages are spoken today on both Sabah coasts and across the Sulu Sea. The linguist Robert Blust found that they are not closely related to Sabah's other indigenous languages. He grouped them with the Barito languages of south-east Borneo and suggested that their speakers began moving north after contact with Malay-speaking Srivijaya, ["beginning probably in the late seventh century"](https://sil-philippines-languages.org/ical/abstracts/Blust_The%20linguistic%20position%20of%20Sama.pdf). He thought they played "a major role in the pre-European spice trade".
 
-The archaeologist Stephen Chia, whose work at Semporna is in chapter 1, sees it differently. He thinks the Austronesian settlers who reached that coast some 3,000 years ago are ["highly likely the ancestors of the Sama Bajau today"](https://borneojournal.um.edu.my/article/download/17600/9993) (Chia 2019, p. 3). Both can be partly true: people may have changed language, or newcomers may have joined those already there. Neither view gives a date when Bajau people reached Sabah.
+The archaeologist Stephen Chia, whose work at Semporna is in [part 1](/posts/sabah-history-01-prehistory-and-early-peoples/), sees it differently. He thinks the Austronesian settlers who reached that coast some 3,000 years ago are ["highly likely the ancestors of the Sama Bajau today"](https://borneojournal.um.edu.my/article/download/17600/9993) (Chia 2019, p. 3). Both can be partly true: people may have changed language, or newcomers may have joined those already there. Neither view gives a date when Bajau people reached Sabah.
 
 ## What the stories add
 
@@ -106,7 +109,7 @@ These stories may preserve a memory of close ties between Chinese, Bruneians and
 
 **Jars with spirits.** Many Kadazandusun hold that certain old Chinese jars have spiritual power. One in Tambunan, named Gantung Sorili, is believed by some to heal the sick (Low Kok On 2012, p. 78). Here the trade is seen from the receiving side. A storage jar from a Chinese kiln became, in a hill village, a being with a name.
 
-**The Johor princess.** The Bajau story of a boat race for a princess of Johor, told in chapter 1, also belongs here. Low pointed out in 1880 that Johor became a kingdom only after the Portuguese took Malacca, which happened in 1511 (his note says 1500). So the story in its present form is probably later than the movements it may recall.
+**The Johor princess.** The Bajau story of a boat race for a princess of Johor, told in [part 1](/posts/sabah-history-01-prehistory-and-early-peoples/), also belongs here. Low pointed out in 1880 that Johor became a kingdom only after the Portuguese took Malacca, which happened in 1511 (his note says 1500). So the story in its present form is probably later than the movements it may recall.
 
 ## What we can say
 
@@ -115,7 +118,7 @@ These stories may preserve a memory of close ties between Chinese, Bruneians and
 3. The people of the interior and the reefs supplied what the trade wanted, and used what it brought in their own ways.
 4. Power was layered and unstable. The same ruler could pay respect to China, answer to Java and be raided by Sulu within a few years.
 
-There was no "Sabah" in any of this, and no single owner of it. That matters for the next chapter, when Brunei and Sulu both claim these coasts.
+There was no "Sabah" in any of this, and no single owner of it. That matters for the [next part](/posts/sabah-history-03-brunei-sulu-and-the-peoples-between/), when Brunei and Sulu both claim these coasts.
 
 ## Sources
 

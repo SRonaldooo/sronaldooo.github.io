@@ -3,13 +3,16 @@ title: "Sabah history, part 6: The Japanese occupation, 1942–1945"
 description: Three and a half years of hunger and fear, a revolt that lasted days, the killing of island villages, and the Sandakan death marches.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, north borneo, second world war, kinabalu guerrillas, sandakan]
 draft: false
 ---
 
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
+
 The Japanese army took North Borneo in about a month. It held it for more than three and a half years. By the end the towns were in ruins, whole island villages had lost most of their men, and nearly every prisoner of war at Sandakan was dead.
 
-This chapter keeps two stories side by side. Australians remember Sandakan. Sabahans remember Petagas. Both happened in the same small country, and local people were part of both.
+This part keeps two stories side by side. Australians remember Sandakan. Sabahans remember Petagas. Both happened in the same small country, and local people were part of both.
 
 *Evidence: written records, war-crimes findings, and memories recorded later. The best study of the 1943 revolt is a book by the historian Danny Wong Tze Ken, which I have read only in newspaper extracts. Figures for local deaths are much weaker than those for prisoners of war.*
 
@@ -104,7 +107,7 @@ Freedom came with destruction. Labuan and Sandakan were destroyed and Jesselton 
 
 ## How many people died?
 
-Nobody knows. An Australian government guide says 16 per cent of the civilian population did not survive the war. It gives no source. If I apply it to the 1931 census total of 277,476 in a UN report (a table used in chapter 5 gives 270,223), it comes to more than 40,000 people. That sum is mine, and the population had probably grown by 1941.
+Nobody knows. An Australian government guide says 16 per cent of the civilian population did not survive the war. It gives no source. If I apply it to the 1931 census total of 277,476 in a UN report (a table used in [part 5](/posts/sabah-history-05-company-rule-labour-and-resistance/) gives 270,223), it comes to more than 40,000 people. That sum is mine, and the population had probably grown by 1941.
 
 I would treat this figure with caution. The population was put at about 331,000 in 1947 and counted at 334,141 in 1951 ([UN 1959](https://digitallibrary.un.org/record/840639/files/A_4087_Add.1-EN.pdf), p. 4). That does not rule out heavy losses, because no one counted between 1931 and the war. But it gives no support to so large a figure either.
 

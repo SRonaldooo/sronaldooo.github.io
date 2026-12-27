@@ -3,9 +3,12 @@ title: "Sabah history, part 11: Project IC and the royal commission"
 description: Were identity cards given to foreigners to change who governed Sabah? What a royal commission found, what witnesses said, what was denied, and what is still only alleged.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, project ic, royal commission, elections, migration, citizenship]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 "Project IC" is the name Sabahans give to an alleged secret scheme. Officials are said to have handed Malaysian identity cards to foreigners, so that they could vote and change who ruled the state.
 
@@ -15,7 +18,7 @@ For decades it was a rumour, a campaign speech and a family argument. In 2012 th
 
 Accurate as far as I could check on 27 December 2026. Corrections are welcome.
 
-This chapter keeps four things apart: what the commission **found**, what witnesses **said**, what was **denied**, and what has been **alleged elsewhere**. An allegation repeated many times is still an allegation.
+This part keeps four things apart: what the commission **found**, what witnesses **said**, what was **denied**, and what has been **alleged elsewhere**. An allegation repeated many times is still an allegation.
 
 ## Why people suspected something
 

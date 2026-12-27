@@ -3,7 +3,8 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const long = '/posts/malaysia-economic-history/';
-const pages = ['/', '/about/', '/posts/hello/', long, '/topics/history/', '/tags/malaysia/', '/search/'];
+const part2 = '/posts/sabah-history-02-first-written-records-and-trade/';
+const pages = ['/', '/about/', '/posts/hello/', long, part2, '/topics/history/', '/tags/malaysia/', '/search/'];
 
 const sideways = (page) => page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
 const watchErrors = (page) => {
@@ -48,6 +49,24 @@ test('search finds text in a post', async ({ page }) => {
   await page.goto('/search/');
   await page.locator('#search input').fill('Melaka');
   await expect(page.locator(`.pagefind-ui__result-link[href^="${long}"]`).first()).toBeVisible();
+});
+
+test('search results have no empty image column on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 740 });
+  await page.goto('/search/');
+  await page.locator('#search input').fill('Sabah');
+  await expect(page.locator('.pagefind-ui__result-link').first()).toBeVisible();
+  await expect(page.locator('.pagefind-ui__result-thumb')).toHaveCount(0);
+});
+
+test('series posts link to the previous and next part', async ({ page }) => {
+  await page.goto(part2);
+  const series = page.getByRole('navigation', { name: 'Series' });
+  await expect(series.locator('a[rel="prev"]')).toHaveAttribute('href', '/posts/sabah-history-01-prehistory-and-early-peoples/');
+  await series.locator('a[rel="next"]').click();
+  await expect(page.locator('h1')).toContainText('part 3');
+  await page.goto('/posts/hello/');
+  await expect(series).toHaveCount(0);
 });
 
 test('feed, sitemap, robots.txt and favicon are served', async ({ request }) => {

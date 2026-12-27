@@ -7,6 +7,6 @@ import Base from '../layouts/Base.astro';
   <div id="search"></div>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
-    if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: true });
+    if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
   </script>
 </Base>

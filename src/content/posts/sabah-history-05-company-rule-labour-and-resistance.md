@@ -3,13 +3,16 @@ title: "Sabah history, part 5: Company rule, labour and resistance, 1881–1941"
 description: How a London company governed North Borneo, who did its work, and who fought it in the courts and with weapons.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, north borneo, mat salleh, rundum, labour, chinese]
 draft: false
 ---
 
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
+
 For sixty years North Borneo was run by a company with shareholders. It had two jobs: to govern and to pay a dividend. It had little money for the first and rarely did well at the second.
 
-This chapter covers three groups who decided how that worked out: the migrants who did much of the paid work, the leaders who took up arms, and the villagers who took the Company to court.
+This part covers three groups who decided how that worked out: the migrants who did much of the paid work, the leaders who took up arms, and the villagers who took the Company to court.
 
 *Evidence: written records, most of them made by the Company or its officers. Murut oral history, collected in the 1990s, is used for the 1915 war and labelled.*
 
@@ -113,7 +116,7 @@ After 1915 there was no more war on that scale. The Company turned slowly toward
 
 **The case for Company rule:** it ended slave raiding, built a railway and paths, and set up courts that villagers could and did use. **The case against:** it imposed taxes that many saw as breaking their rights, let thousands work in deadly conditions, and answered resistance by burning villages. The evidence supports both lists. It also shows that people inside North Borneo kept pushing back, by petition, lawsuit, strike and war.
 
-Company rule was cut short in January 1942, when the Japanese army arrived. The next chapter covers what followed.
+Company rule was cut short in January 1942, when the Japanese army arrived. The [next part](/posts/sabah-history-06-japanese-occupation/) covers what followed.
 
 ## Sources
 

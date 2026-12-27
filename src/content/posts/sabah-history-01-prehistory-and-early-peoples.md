@@ -1,13 +1,16 @@
 ---
-title: "Sabah history, part 1: Sabah before writing: prehistory and early peoples"
+title: "Sabah history, part 1: Prehistory and early peoples"
 description: What stone tools, languages, genes and oral traditions can and cannot tell us about the first people of northern Borneo.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, borneo, prehistory, archaeology]
 draft: false
 ---
 
-People lived in what is now Sabah for many thousands of years before anyone wrote about it. This chapter covers that time. "Sabah" here means only the land inside today's borders. No such unit existed then.
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
+
+People lived in what is now Sabah for many thousands of years before anyone wrote about it. This part covers that time. "Sabah" here means only the land inside today's borders. No such unit existed then.
 
 The evidence comes in four kinds, and they answer different questions:
 
@@ -16,7 +19,7 @@ The evidence comes in four kinds, and they answer different questions:
 - **Genetics** shows ancestry. It does not show language, culture or identity.
 - **Oral tradition** says how communities explain their own origins, rights and duties. It is evidence of meaning and memory, and should not be forced into a timeline.
 
-Each section says which kind it uses. **There are no written records in this chapter.** Those begin in chapter 2.
+Each section says which kind it uses. **There are no written records in this part.** Those begin in [part 2](/posts/sabah-history-02-first-written-records-and-trade/).
 
 ## The oldest claim: Mansuli
 
@@ -79,7 +82,7 @@ By the early to middle first millennium AD, people at Madai had iron, copper or 
 
 In the second millennium AD, log coffins widely replaced jar burial in the east (p. 296). A coffin with a carved buffalo-head lid at Melanta Tutup, near Semporna, was [radiocarbon dated to AD 880–1110](https://mail.seaa-web.org/sites/default/files/publications/bseaa-2/BSEAA2-Chia.pdf) (Chia 2008, p. 3). At Batu Tulug, above the Kinabatangan River, the Heritage Department counts [125 coffins, 700 to 900 years old](https://www.heritage.gov.my/en/arkeologi-sabah/agop-batu-tulug-kinabatangan-sabah-900-tahun.html), with carved buffalo, crocodiles, snakes and birds. It says more than 2,000 are believed to lie in caves around the valley.
 
-These were societies with skilled carvers, long-distance goods and people honoured in death. They also overlap in time with the first written records from the region, the subject of chapter 2. "Prehistoric" describes our lack of documents, not how people lived.
+These were societies with skilled carvers, long-distance goods and people honoured in death. They also overlap in time with the first written records from the region, the subject of [part 2](/posts/sabah-history-02-first-written-records-and-trade/). "Prehistoric" describes our lack of documents, not how people lived.
 
 ## What the languages say
 
@@ -110,11 +113,11 @@ Those findings fit together if some ancestors were here before the farmers and o
 
 A 2023 study found [no clear evidence of early settlement](https://doi.org/10.51200/jba.v8i1.4840) around the site, while stressing how much it matters to the community (Jolius 2023). That is not a disproof. The tradition explains kinship and the duty owed to rice, and it does that whether or not a village is ever dug up there.
 
-**Idahan: the golden deer.** The Idahan of Lahad Datu trace their descent from Besai, who came from the Kinabatangan. Seven generations later, a hunter named Apoi, or Gomorid in another version, chased a golden deer with his dog Siod Rapat. The chase led them to the caves. At each hill the dog spoke: "Brother, remember also this hill. Its name is Baturong. In the future it will give you and your children riches" ([Ismail 1999](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/56703/1/KJ00000132107.pdf), quoting Orolfo). The riches are edible birds' nests, and the story still supports Idahan rights to harvest them.
+**Idahan: the golden deer.** The Idahan of Lahad Datu trace their descent from Besai, who came from the Kinabatangan. Seven generations later, a hunter named Apoi, or Gomorid in another version, chased a golden deer with his dog Siod Rapat. The chase led them to the caves. At each hill the dog spoke: "Brother, remember also this hill. Its name is Baturong. In the future it will give you and your children riches" ([Ismail 1999](https://hdl.handle.net/2433/56703), quoting Orolfo). The riches are edible birds' nests, and the story still supports Idahan rights to harvest them.
 
 These are the same hills, Madai and Baturong, where archaeologists found hunters' camps. It is tempting to join the two, but the archaeology shows long gaps, and nothing proves that the first hunters were Idahan ancestors. What can be said is that the Idahan have their own names, rules and history for these caves.
 
-**Bajau and Sama: the boat race.** Elders on the islands of Omadal and Bum-Bum tell of two brothers from Sulu who raced for a princess of Johor. The loser's boat broke, and he sailed on to Zamboanga and later to Omadal ([Ismail Ali and Mohammad Raduan 2011](https://ejournal.um.edu.my/index.php/BRJ/article/download/9835/6947/19770)). Scholars still debate [Johor and the southern Philippines](https://ejournal.usm.my/mjha/article/download/5051/6157/9177) as places of origin (Yusry and others 2025). Chapter 2 returns to this, because the Johor in the story belongs to a later age.
+**Bajau and Sama: the boat race.** Elders on the islands of Omadal and Bum-Bum tell of two brothers from Sulu who raced for a princess of Johor. The loser's boat broke, and he sailed on to Zamboanga and later to Omadal ([Ismail Ali and Mohammad Raduan 2011](https://ejournal.um.edu.my/index.php/BRJ/article/download/9835/6947/19770)). Scholars still debate [Johor and the southern Philippines](https://ejournal.usm.my/mjha/article/download/5051/6157/9177) as places of origin (Yusry and others 2025). [Part 2](/posts/sabah-history-02-first-written-records-and-trade/) returns to this, because the Johor in the story belongs to a later age.
 
 I have not yet found a well-sourced published account of Murut, Rungus or Orang Sungai origin traditions, so they are missing here. That is a gap in my reading, not in their histories.
 
@@ -149,7 +152,7 @@ None of this ranks today's communities by who was "first". Archaeology cannot do
 - Hanafi Hussin and Judeth John Baptist, ["Death and Rites among the Kadazan Penampang of Sabah"](https://ejournal.um.edu.my/index.php/BRJ/article/download/16711/9877/176234), *Borneo Research Journal* 9, 2015.
 - Hanafi Hussin, ["Performing Rice Farming Rituals by Penampang Kadazan of East Malaysia"](https://jati.um.edu.my/index.php/jati/article/download/6208/3909/13569), *Jati* 13, 2008.
 - Johnnatan Jolius, ["Tugu Nunuk Ragang, Ranau"](https://doi.org/10.51200/jba.v8i1.4840), *Jurnal Borneo Arkhailogia* 8(1), 2023. In Malay.
-- Mohamed Yusoff Ismail, ["Social Control and Bird's Nest Harvesting among the Idahan"](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/56703/1/KJ00000132107.pdf), *Southeast Asian Studies*, 1999.
+- Mohamed Yusoff Ismail, ["Social Control and Bird's Nest Harvesting among the Idahan"](https://hdl.handle.net/2433/56703), *Southeast Asian Studies*, 1999.
 - Ismail Ali and Mohammad Raduan Mohd Ariff, ["Since Birth Till Death, What Is Their Status"](https://ejournal.um.edu.my/index.php/BRJ/article/download/9835/6947/19770), *Borneo Research Journal* 5, 2011.
 - Yusry Sulaiman and others, ["Asal Usul Masyarakat Bajau di Pantai Barat Borneo Utara"](https://ejournal.usm.my/mjha/article/download/5051/6157/9177), *Minden Journal of History and Archaeology* 2(2), 2025. In Malay.
 

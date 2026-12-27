@@ -1,11 +1,14 @@
 ---
-title: "Sabah history, part 12: Sabah since 2008"
+title: "Sabah history, part 12: 2008 to today"
 description: An armed landing, a claim for billions, governments that would not stay put, and a promise about money from 1963 that is now before the courts.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, ma63, 40 per cent grant, sulu claim, oil, elections]
 draft: false
 ---
+
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
 
 On 17 October 2025 a judge in Kota Kinabalu ruled on a sum of money first promised in 1963. The federal government, she said, had [acted unlawfully](https://www.malaymail.com/news/malaysia/2025/10/17/high-court-rules-federal-government-unlawfully-withheld-sabahs-40pc-share-of-federal-revenue-for-50-years/194943). It had not given Sabah its due for almost fifty years.
 
@@ -29,15 +32,15 @@ Nine members of the Malaysian security forces died ([Malay Mail](https://www.mal
 
 Nine men were convicted of waging war against the king. In 2016 the High Court gave all nine [life in prison](https://www.malaymail.com/news/malaysia/2016/07/26/nine-in-lahad-datu-case-spared-the-gallows/1169629). The judge said there was no evidence that they had been in the clashes that killed or injured people. In 2017 the Court of Appeal changed the sentence to death. Two died in prison. In October 2024 the Federal Court refused to review the sentences of the other seven.
 
-Many people in Sabah have family roots in Sulu, some of them many generations old (chapter 3). The landing was the act of one armed group, not of a community.
+Many people in Sabah have family roots in Sulu, some of them many generations old ([part 3](/posts/sabah-history-03-brunei-sulu-and-the-peoples-between/)). The landing was the act of one armed group, not of a community.
 
 ## The heirs go to court
 
-Chapter 4 described the deed of 1878, and the yearly payment that came with it. Malaysia went on paying the sultan's heirs until 2013. Then it stopped.
+[Part 4](/posts/sabah-history-04-deeds-and-concessions/) described the deed of 1878, and the yearly payment that came with it. Malaysia went on paying the sultan's heirs until 2013. Then it stopped.
 
 A group who say they are heirs took the matter to arbitration. In February 2022 a sole arbitrator, sitting in Paris, ordered Malaysia to pay them [US$14.92 billion](https://www.proskauer.com/blog/end-of-the-sultan-of-sulu-saga-the-paris-court-of-appeal-annuls-the-final-award). A Madrid court had already cancelled his appointment.
 
-**The heirs' case:** the deed was a lease (chapter 4 sets out that argument), Malaysia broke it by stopping the payments, and disputes under it were meant to go to an arbitrator.
+**The heirs' case:** the deed was a lease ([part 4](/posts/sabah-history-04-deeds-and-concessions/) sets out that argument), Malaysia broke it by stopping the payments, and disputes under it were meant to go to an arbitrator.
 
 **Malaysia's case:** it never agreed to this arbitration. The deed sent disputes to a British consul, and that post no longer exists.
 
@@ -64,7 +67,7 @@ The vote of 2025 went to parties based in Sabah. Those run from the peninsula di
 
 A change to the constitution, passed by the lower house in December 2021, [took effect in February 2022](https://www.malaymail.com/news/malaysia/2022/02/11/law-minister-amendments-to-federal-constitution-on-rights-of-sabah-and-sara/2040994). It now lists Sabah and Sarawak apart from the states of the peninsula, as it did [until 1976](https://constitutionnet.org/news/restoring-constitutional-status-sabah-and-sarawak-first-step-long-journey-redemption), and it mentions the Malaysia Agreement by name. No member of that house [voted against](https://www.freemalaysiatoday.com/category/nation/2021/12/14/dewan-rakyat-unanimously-passes-ma63-bill). One Sabah scholar said this [did not make the two states equal partners](https://www.thevibes.com/index.php/articles/news/49759/not-equal-yet-but-getting-there-reality-of-constitutional-changes-for-sabah-swak), but gave them something to build on.
 
-Then there is the money. Chapter 8 explained the special grant. The constitution promises Sabah two-fifths, or 40 per cent, of the growth in federal revenue from the state since 1963. The amount was to be reviewed from time to time. For decades it was [reviewed only once](https://www.malaymail.com/news/malaysia/2025/11/12/what-are-sabahs-lost-years-and-why-is-it-entitled-to-get-back-40pc-from-the-malaysian-govt-annually-according-to-the-high-court-judgment/198044), for 1969 to 1973. After that Sabah got the 1973 amount, RM26.7 million, year after year. It was doubled for a single year, 2019 or 2020 (sources differ).
+Then there is the money. [Part 8](/posts/sabah-history-08-road-to-malaysia/) explained the special grant. The constitution promises Sabah two-fifths, or 40 per cent, of the growth in federal revenue from the state since 1963. The amount was to be reviewed from time to time. For decades it was [reviewed only once](https://www.malaymail.com/news/malaysia/2025/11/12/what-are-sabahs-lost-years-and-why-is-it-entitled-to-get-back-40pc-from-the-malaysian-govt-annually-according-to-the-high-court-judgment/198044), for 1969 to 1973. After that Sabah got the 1973 amount, RM26.7 million, year after year. It was doubled for a single year, 2019 or 2020 (sources differ).
 
 New orders followed in 2022, 2023 and 2025. The [latest](https://repositori.parlimen.gov.my/bitstream/123456789/3521/115/ST.148.2025) gives RM125.6 million for 2022, about RM300 million for each of the next two years, and RM600 million a year from 2025 to 2029. In 2026 the federal government raised that year's payment to [RM1.5 billion](https://www.thestar.com.my/news/nation/2026/05/31/rm15bil-headed-to-sabah). The state calls it [only an interim settlement](https://www.dailyexpress.com.my/news/285125/interim-special-grant-rm600-million-received/).
 
@@ -96,7 +99,7 @@ Many of the Bajau Laut, a people of the sea, belong on paper to no country. In J
 
 On 21 December 2026 BN said it was [leaving the federal government](https://theedgemalaysia.com/node/830459). For a few days 24 members of Parliament from Sarawak and 14 from Sabah [held the balance](https://www.intellinews.com/malaysias-anwar-loses-umno-but-holds-on-with-borneos-backing/). On 27 December, after an audience with the king, BN's chairman, Ahmad Zahid Hamidi, said its ministers [would return](https://www.malaysiakini.com/news/917257-zahid-bn-ministers-deputy-ministers-to-return-to-govt). He also said the king had decreed a general election [by June 2027](https://www.malaymail.com/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625). That is his account. The prime minister, Anwar Ibrahim, was due to see the king the next day, and [said](https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655) that appointing ministers and dissolving Parliament are matters for the prime minister's advice and the king's jurisdiction.
 
-One pattern runs through all twelve chapters. People from elsewhere have often drawn lines around Sabah on paper: in deeds, treaties, charters and agreements. The people who lived there traded, moved, farmed, fought, voted and argued within those lines, and often across them. The papers matter, and courts are still reading them. But they were never the whole story.
+One pattern runs through all twelve parts. People from elsewhere have often drawn lines around Sabah on paper: in deeds, treaties, charters and agreements. The people who lived there traded, moved, farmed, fought, voted and argued within those lines, and often across them. The papers matter, and courts are still reading them. But they were never the whole story.
 
 ## Sources
 

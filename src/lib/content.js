@@ -34,6 +34,14 @@ export function assertValidPosts(posts) {
   }
 }
 
+/** The posts before and after this one in its series. File names set the order. */
+export function seriesNeighbours(posts, post) {
+  if (!post.data.series) return {};
+  const parts = posts.filter((p) => p.data.series === post.data.series).sort((a, b) => a.id.localeCompare(b.id, 'en'));
+  const at = parts.findIndex((p) => p.id === post.id);
+  return { previous: parts[at - 1], next: parts[at + 1] };
+}
+
 /** Counts the words a reader sees in a Markdown body. Reading time assumes 230 words a minute. */
 export function readingStats(markdown) {
   const text = markdown

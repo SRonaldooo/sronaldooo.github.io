@@ -3,13 +3,16 @@ title: "Sabah history, part 3: Brunei, Sulu and the peoples between them, to 186
 description: Two sultanates claimed northern Borneo, but daily power often lay with river chiefs, villages, traders and raiders.
 date: 2026-12-27
 topic: History
+series: Sabah history
 tags: [sabah, brunei, sulu, borneo]
 draft: false
 ---
 
+*Drafted and fact-checked with AI tools. Where the text says 'I', it refers to that AI-assisted research; I have not personally read every source.*
+
 On a modern map, a country fills the space inside its borders. Northern Borneo before 1865 did not work like that. Sultans claimed rivers, people and the right to collect goods. A chief might recognise a distant ruler and send him nothing. A hill village might not recognise anyone.
 
-This matters because the later deeds of 1877–78, and the Philippine claim, rest on what Brunei and Sulu really held here. This chapter sets out what each said, and then what visitors saw.
+This matters because the later deeds of 1877–78, and the Philippine claim, rest on what Brunei and Sulu really held here. This part sets out what each said, and then what visitors saw.
 
 *Evidence: written records, unless marked. Most are by Europeans with interests of their own. The Brunei and Sulu traditions were written down long after the events.*
 
@@ -69,7 +72,7 @@ Village heads near the mountain also asked him for payment to pass through. He c
 
 ### Bajau
 
-Forrest described two ways of Bajau life: people who lived in houses, fished and made salt, and people who lived in boats and moved with the monsoon. They were "said to come originally from Johore" (pp. 394–395). This is an early written trace of the tradition told in chapters 1 and 2.
+Forrest described two ways of Bajau life: people who lived in houses, fished and made salt, and people who lived in boats and moved with the monsoon. They were "said to come originally from Johore" (pp. 394–395). This is an early written trace of the tradition told in parts [1](/posts/sabah-history-01-prehistory-and-early-peoples/) and [2](/posts/sabah-history-02-first-written-records-and-trade/).
 
 By the 1850s the Bajau around Tempasuk were also farmers and riders. St John said they accepted a datu appointed by Brunei, "but they never pay taxes to the supreme Government" and obeyed him only when it suited them (p. 372).
 
@@ -108,7 +111,7 @@ Both can be true. He profited from slavery, and his rivals gained from calling h
 - **Interior:** many communities paid no one.
 - **Everywhere:** people traded, married, raided and moved across all these lines.
 
-So when foreigners arrived to buy "North Borneo", there were two sellers and no agreed border. Nor had anyone asked the people who lived there. That is chapter 4.
+So when foreigners arrived to buy "North Borneo", there were two sellers and no agreed border. Nor had anyone asked the people who lived there. That is [part 4](/posts/sabah-history-04-deeds-and-concessions/).
 
 ## Sources
 
